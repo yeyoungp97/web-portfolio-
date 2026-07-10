@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat *)",
+      "Bash(grep *)",
+      "Bash(rg *)",
+      "Bash(find *)",
+      "Bash(ls *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(git diff *)",
+      "Bash(git status *)",
+      "Bash(git reflog *)",
+      "Bash(git branch *)",
+      "Bash(git stash list*)",
+      "Bash(git fsck *)",
+      "Bash(ls -la ~/Documents/coding/ 2>/dev/null; echo \"---trash check---\"; ls -la ~/.Trash 2>/dev/null | grep -i portfolio; echo \"---vscode local history---\"; find \"$HOME/Library/Application Support/Code\" -iname \"*.json\" -path \"*History*\" 2>/dev/null | head -5)",
+      "Read(//Users/young/.Trash/**)",
+      "Read(//Users/young/Library/Application Support/Code/**)",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(cat \"/Users/young/Library/Application Support/Code/User/History/-7430ad95/entries.json\")",
+      "Read(//Users/young/Library/Application Support/Code/User/History/-7430ad95/**)",
+      "Edit(/.claude/skills/git-commit/**)",
+      "Bash(uv sync *)",
+      "Bash(uv run *)"
+    ]
+  }
+}
