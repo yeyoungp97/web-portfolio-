@@ -20,8 +20,8 @@ export const HERO = {
 } satisfies Record<string, Bilingual>;
 
 export const PROJECT_CASE_STUDY = {
-  problemLabel: { en: "00 Problem", ko: "00 문제" },
-  solutionLabel: { en: "01 Solution", ko: "01 해결" },
+  problemLabel: { en: "01 Problem", ko: "01 문제" },
+  solutionLabel: { en: "02 Solution", ko: "02 해결" },
   bannerPlaceholder: { en: "banner placeholder", ko: "배너 플레이스홀더" },
 } satisfies Record<string, Bilingual>;
 
