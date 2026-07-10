@@ -25,7 +25,7 @@ export default function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="inline-flex h-9 items-center justify-center rounded-full border border-border bg-surface-primary px-4 text-body font-semibold text-content-primary transition-colors hover:bg-surface-secondary"
+              className="inline-flex h-9 items-center justify-center rounded-full border border-border bg-surface-primary px-4 text-nav font-semibold text-content-primary transition-colors hover:bg-surface-secondary"
             >
               {t(link.label)}
             </a>
@@ -34,7 +34,7 @@ export default function Navbar() {
             type="button"
             onClick={toggleLocale}
             aria-label="Switch language"
-            className="px-2 text-body font-semibold text-content-secondary transition-colors hover:text-content-primary"
+            className="px-2 text-nav font-semibold text-content-secondary transition-colors hover:text-content-primary"
           >
             {locale === "ko" ? "EN" : "한글"}
           </button>
@@ -57,7 +57,7 @@ export default function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="rounded-lg px-2 py-3 text-body font-semibold text-content-primary"
+              className="rounded-lg px-2 py-3 text-nav font-semibold text-content-primary"
               onClick={() => setIsMenuOpen(false)}
             >
               {t(link.label)}
@@ -69,7 +69,7 @@ export default function Navbar() {
               toggleLocale();
               setIsMenuOpen(false);
             }}
-            className="rounded-lg px-2 py-3 text-left text-body font-semibold text-content-secondary"
+            className="rounded-lg px-2 py-3 text-left text-nav font-semibold text-content-secondary"
           >
             {locale === "ko" ? "EN" : "한글"}
           </button>

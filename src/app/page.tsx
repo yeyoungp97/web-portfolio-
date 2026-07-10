@@ -16,10 +16,9 @@ export default function Home() {
         <ProjectCaseStudy key={project.id} project={project} />
       ))}
       <FeatureTimeline />
-      <Testimonials index={1} />
       <ProjectGrid />
       <ProjectDeepDive />
-      <Testimonials index={2} />
+      <Testimonials />
     </div>
   );
 }

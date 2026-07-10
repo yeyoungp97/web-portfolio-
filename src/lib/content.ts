@@ -25,65 +25,31 @@ export const PROJECT_CASE_STUDY = {
   bannerPlaceholder: { en: "banner placeholder", ko: "배너 플레이스홀더" },
 } satisfies Record<string, Bilingual>;
 
-export const FEATURE_TIMELINE = {
-  eyebrowPrefix: { en: "02 Deep dive —", ko: "02 딥다이브 —" },
+export const ARCHIVE_TIMELINE = {
+  eyebrow: { en: "02 Archive", ko: "02 아카이브" },
   heading: {
-    en: "Breaking down one project from start to finish.",
-    ko: "한 프로젝트를 처음부터 끝까지 뜯어봅니다.",
+    en: "A year-by-year record of what I've worked on.",
+    ko: "연도별로 걸어온 과정을 기록합니다.",
   },
-  visualPlaceholder: { en: "process visual", ko: "프로세스 비주얼" },
+  visualPlaceholder: { en: "archive visual", ko: "아카이브 비주얼" },
 } satisfies Record<string, Bilingual>;
 
-export const PROCESS_STEPS: { number: string; title: Bilingual; description: Bilingual }[] = [
-  {
-    number: "02a",
-    title: { en: "Discover", ko: "발견" },
-    description: { en: "Research to define the real problem.", ko: "리서치로 진짜 문제를 정의합니다." },
-  },
-  {
-    number: "02b",
-    title: { en: "Define", ko: "정의" },
-    description: {
-      en: "Prioritize based on what was defined.",
-      ko: "정의된 문제를 기준으로 우선순위를 정합니다.",
-    },
-  },
-  {
-    number: "02c",
-    title: { en: "Design", ko: "설계" },
-    description: {
-      en: "Design user flows and interfaces in detail.",
-      ko: "사용자 흐름과 인터페이스를 촘촘하게 설계합니다.",
-    },
-  },
-  {
-    number: "02d",
-    title: { en: "Validate", ko: "검증" },
-    description: {
-      en: "Test hypotheses quickly with prototypes.",
-      ko: "프로토타입으로 가설을 빠르게 검증합니다.",
-    },
-  },
-  {
-    number: "02e",
-    title: { en: "Ship", ko: "출시" },
-    description: {
-      en: "Polish, release, and reflect on the results together.",
-      ko: "완성도 있게 다듬어 릴리즈하고, 결과를 함께 돌아봅니다.",
-    },
-  },
-];
-
 export const TESTIMONIALS = {
-  quote: (index: number): Bilingual => ({
-    en: `"[Colleague quote ${index}] Placeholder — to be replaced with a real comment from someone I've worked with."`,
-    ko: `"[동료 평가 ${index}] 실제 인용문 플레이스홀더 — 함께 일한 동료의 실제 코멘트로 교체 예정입니다."`,
+  eyebrow: { en: "Colleagues", ko: "동료 평가" },
+} satisfies Record<string, Bilingual>;
+
+export const TESTIMONIAL_ITEMS: { quote: Bilingual; attribution: Bilingual }[] = [1, 2, 3, 4].map(
+  (index) => ({
+    quote: {
+      en: `"[Colleague quote ${index}] Placeholder — to be replaced with a real comment from someone I've worked with."`,
+      ko: `"[동료 평가 ${index}] 실제 인용문 플레이스홀더 — 함께 일한 동료의 실제 코멘트로 교체 예정입니다."`,
+    },
+    attribution: {
+      en: `[Colleague name ${index}], [role placeholder]`,
+      ko: `[동료 이름 ${index}], [직책 플레이스홀더]`,
+    },
   }),
-  attribution: (index: number): Bilingual => ({
-    en: `[Colleague name ${index}], [role placeholder]`,
-    ko: `[동료 이름 ${index}], [직책 플레이스홀더]`,
-  }),
-} as const;
+);
 
 export const PROJECT_GRID = {
   eyebrow: { en: "03 Selected work", ko: "03 선정 작업" },
