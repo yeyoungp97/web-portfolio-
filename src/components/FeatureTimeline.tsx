@@ -43,7 +43,7 @@ export default function FeatureTimeline() {
           </ol>
 
           <div className="hidden md:block">
-            <div className="sticky top-24 flex aspect-[3/4] items-center justify-center rounded-card border border-white/20">
+            <div className="sticky top-[calc(50vh+1.75rem)] -translate-y-1/2 flex aspect-[3/4] items-center justify-center rounded-card border border-white/20">
               <span className="text-body font-semibold opacity-60">
                 {t(ARCHIVE_TIMELINE.visualPlaceholder)}
               </span>

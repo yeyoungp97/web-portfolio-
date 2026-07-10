@@ -43,7 +43,7 @@ export default function CategoryPageContent({
             {t(COPY.empty)}
           </p>
         ) : (
-          <div className="mt-16 grid grid-cols-1 gap-gutter md:grid-cols-3">
+          <div className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-3">
             {projects.map((project) => (
               <ProjectCard key={project.id} project={project} />
             ))}

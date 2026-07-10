@@ -18,7 +18,7 @@ export default function ProjectGrid() {
           {t(PROJECT_GRID.heading)}
         </h2>
 
-        <div className="mt-16 grid grid-cols-1 gap-gutter md:grid-cols-3">
+        <div className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-3">
           {PROJECTS.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
