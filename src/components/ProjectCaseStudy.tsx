@@ -1,31 +1,37 @@
+"use client";
+
+import { useLanguage } from "@/lib/i18n";
+import { PROJECT_CASE_STUDY } from "@/lib/content";
 import type { Project } from "@/lib/projects";
 
 export default function ProjectCaseStudy({ project }: { project: Project }) {
+  const { t } = useLanguage();
+
   return (
     <article className="bg-surface-primary">
       <div className="mx-auto max-w-(--container-page) px-6 py-16 md:px-20 md:py-24">
         <div className="flex aspect-[2/1] items-center justify-center rounded-3xl bg-surface-secondary">
           <span className="text-body font-semibold text-content-secondary">
-            {project.title} — banner placeholder
+            {t(project.title)} — {t(PROJECT_CASE_STUDY.bannerPlaceholder)}
           </span>
         </div>
 
         <div className="mt-16 grid gap-10 md:grid-cols-3 md:gap-x-8">
           <div>
             <p className="text-body font-semibold text-content-secondary">
-              00 Problem
+              {t(PROJECT_CASE_STUDY.problemLabel)}
             </p>
             <p className="mt-6 text-body font-semibold text-content-primary text-balance">
-              {project.problem}
+              {t(project.problem)}
             </p>
           </div>
 
           <div className="md:col-start-3">
             <p className="text-body font-semibold text-content-secondary">
-              01 Solution
+              {t(PROJECT_CASE_STUDY.solutionLabel)}
             </p>
             <p className="mt-6 text-body font-semibold text-content-primary text-balance">
-              {project.solution}
+              {t(project.solution)}
             </p>
           </div>
         </div>

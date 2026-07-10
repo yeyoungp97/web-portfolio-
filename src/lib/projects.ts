@@ -1,10 +1,25 @@
+import type { Bilingual } from "@/lib/i18n";
+
+export type Category = {
+  slug: string;
+  label: Bilingual;
+};
+
+export const CATEGORIES: Category[] = [
+  { slug: "ux-design", label: { en: "UX Design", ko: "UX 디자인" } },
+  { slug: "ux-research", label: { en: "UX Research", ko: "UX 리서치" } },
+  { slug: "ux-strategy", label: { en: "UX Strategy", ko: "UX 전략" } },
+  { slug: "design-systems", label: { en: "Design Systems", ko: "디자인 시스템" } },
+  { slug: "product-design", label: { en: "Product Design", ko: "프로덕트 디자인" } },
+];
+
 export type Project = {
   id: string;
   number: string;
-  category: string;
-  title: string;
-  problem: string;
-  solution: string;
+  categorySlug: string;
+  title: Bilingual;
+  problem: Bilingual;
+  solution: Bilingual;
 };
 
 /**
@@ -16,39 +31,64 @@ export const PROJECTS: Project[] = [
   {
     id: "project-01",
     number: "01",
-    category: "UX Design",
-    title: "[Project 01] 프로젝트명 플레이스홀더",
-    problem:
-      "[Project 01] Problem 플레이스홀더 — 실제 문제 정의 문장으로 교체 예정입니다.",
-    solution:
-      "[Project 01] Solution 플레이스홀더 — 실제 해결 방식 문장으로 교체 예정입니다.",
+    categorySlug: "ux-design",
+    title: {
+      en: "[Project 01] Project name placeholder",
+      ko: "[Project 01] 프로젝트명 플레이스홀더",
+    },
+    problem: {
+      en: "[Project 01] Problem placeholder — to be replaced with the real problem statement.",
+      ko: "[Project 01] Problem 플레이스홀더 — 실제 문제 정의 문장으로 교체 예정입니다.",
+    },
+    solution: {
+      en: "[Project 01] Solution placeholder — to be replaced with the real solution statement.",
+      ko: "[Project 01] Solution 플레이스홀더 — 실제 해결 방식 문장으로 교체 예정입니다.",
+    },
   },
   {
     id: "project-02",
     number: "02",
-    category: "UX Research",
-    title: "[Project 02] 프로젝트명 플레이스홀더",
-    problem:
-      "[Project 02] Problem 플레이스홀더 — 실제 문제 정의 문장으로 교체 예정입니다.",
-    solution:
-      "[Project 02] Solution 플레이스홀더 — 실제 해결 방식 문장으로 교체 예정입니다.",
+    categorySlug: "ux-research",
+    title: {
+      en: "[Project 02] Project name placeholder",
+      ko: "[Project 02] 프로젝트명 플레이스홀더",
+    },
+    problem: {
+      en: "[Project 02] Problem placeholder — to be replaced with the real problem statement.",
+      ko: "[Project 02] Problem 플레이스홀더 — 실제 문제 정의 문장으로 교체 예정입니다.",
+    },
+    solution: {
+      en: "[Project 02] Solution placeholder — to be replaced with the real solution statement.",
+      ko: "[Project 02] Solution 플레이스홀더 — 실제 해결 방식 문장으로 교체 예정입니다.",
+    },
   },
   {
     id: "project-03",
     number: "03",
-    category: "UX Strategy",
-    title: "[Project 03] 프로젝트명 플레이스홀더",
-    problem:
-      "[Project 03] Problem 플레이스홀더 — 실제 문제 정의 문장으로 교체 예정입니다.",
-    solution:
-      "[Project 03] Solution 플레이스홀더 — 실제 해결 방식 문장으로 교체 예정입니다.",
+    categorySlug: "ux-strategy",
+    title: {
+      en: "[Project 03] Project name placeholder",
+      ko: "[Project 03] 프로젝트명 플레이스홀더",
+    },
+    problem: {
+      en: "[Project 03] Problem placeholder — to be replaced with the real problem statement.",
+      ko: "[Project 03] Problem 플레이스홀더 — 실제 문제 정의 문장으로 교체 예정입니다.",
+    },
+    solution: {
+      en: "[Project 03] Solution placeholder — to be replaced with the real solution statement.",
+      ko: "[Project 03] Solution 플레이스홀더 — 실제 해결 방식 문장으로 교체 예정입니다.",
+    },
   },
 ];
 
-export const WORK_CATEGORIES = [
-  "UX Design",
-  "UX Research",
-  "UX Strategy",
-  "Design Systems",
-  "Product Design",
-];
+export function getCategoryCount(slug: string): number {
+  return PROJECTS.filter((project) => project.categorySlug === slug).length;
+}
+
+export function getProjectsByCategory(slug: string): Project[] {
+  return PROJECTS.filter((project) => project.categorySlug === slug);
+}
+
+export function getCategoryBySlug(slug: string): Category | undefined {
+  return CATEGORIES.find((category) => category.slug === slug);
+}

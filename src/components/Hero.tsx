@@ -1,4 +1,12 @@
+"use client";
+
+import { Search } from "lucide-react";
+import { useLanguage } from "@/lib/i18n";
+import { HERO } from "@/lib/content";
+
 export default function Hero() {
+  const { t } = useLanguage();
+
   return (
     <section className="bg-surface-primary">
       <div className="mx-auto max-w-(--container-page) px-6 pt-8 pb-10 md:px-20 md:pt-12 md:pb-12">
@@ -6,21 +14,21 @@ export default function Hero() {
           YeYoung Paeng
         </h1>
         <p className="mt-8 max-w-md text-body font-regular font-sans text-content-secondary">
-          안녕하세요, 사용자 리서치와 프로덕트 디자인을 넘나들며 복잡한 문제를
-          단순한 경험으로 바꾸는 작업을 합니다.
+          {t(HERO.intro)}
         </p>
 
         <div className="mt-10 flex max-w-md items-center gap-2 rounded-button border border-border bg-white p-1.5">
           <input
             type="text"
-            placeholder="What do you want to know about me?"
+            placeholder={t(HERO.searchPlaceholder)}
             className="min-w-0 flex-1 bg-transparent pl-4 text-[16px] font-semibold font-sans text-content-primary placeholder:text-content-secondary placeholder:font-regular focus:outline-none"
           />
           <button
             type="button"
-            className="relative z-10 inline-flex h-9 shrink-0 items-center justify-center rounded-button bg-content-primary px-4 text-body font-semibold text-content-invert-primary transition-colors hover:bg-[#333333]"
+            aria-label={t(HERO.searchAria)}
+            className="relative z-10 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-button bg-content-primary text-content-invert-primary transition-colors hover:bg-[#333333]"
           >
-            Ask
+            <Search size={16} />
           </button>
         </div>
       </div>

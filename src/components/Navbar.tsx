@@ -2,16 +2,12 @@
 
 import { useState } from "react";
 import { Gem, Menu, X } from "lucide-react";
-
-const NAV_LINKS = [
-  { label: "Work", href: "#work" },
-  { label: "Project", href: "#project" },
-  { label: "Archive", href: "#archive" },
-  { label: "About Me", href: "#about" },
-];
+import { useLanguage } from "@/lib/i18n";
+import { NAV_LINKS } from "@/lib/content";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { locale, toggleLocale, t } = useLanguage();
 
   return (
     <header className="sticky top-0 z-50 bg-surface-primary/80 backdrop-blur-md">
@@ -31,9 +27,17 @@ export default function Navbar() {
               href={link.href}
               className="inline-flex h-9 items-center justify-center rounded-full border border-border bg-surface-primary px-4 text-body font-semibold text-content-primary transition-colors hover:bg-surface-secondary"
             >
-              {link.label}
+              {t(link.label)}
             </a>
           ))}
+          <button
+            type="button"
+            onClick={toggleLocale}
+            aria-label="Switch language"
+            className="px-2 text-body font-semibold text-content-secondary transition-colors hover:text-content-primary"
+          >
+            {locale === "ko" ? "EN" : "한글"}
+          </button>
         </nav>
 
         <button
@@ -56,9 +60,19 @@ export default function Navbar() {
               className="rounded-lg px-2 py-3 text-body font-semibold text-content-primary"
               onClick={() => setIsMenuOpen(false)}
             >
-              {link.label}
+              {t(link.label)}
             </a>
           ))}
+          <button
+            type="button"
+            onClick={() => {
+              toggleLocale();
+              setIsMenuOpen(false);
+            }}
+            className="rounded-lg px-2 py-3 text-left text-body font-semibold text-content-secondary"
+          >
+            {locale === "ko" ? "EN" : "한글"}
+          </button>
         </nav>
       )}
     </header>
