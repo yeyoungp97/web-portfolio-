@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Gem, Menu, X } from "lucide-react";
 
 const NAV_LINKS = [
   { label: "Work", href: "#work" },
@@ -14,18 +14,22 @@ export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
-      <div className="mx-auto flex max-w-(--container-page) items-center justify-between px-6 py-4 md:px-20">
-        <a href="#" className="text-lg font-semibold tracking-tight text-foreground">
+    <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md">
+      <div className="mx-auto flex max-w-(--container-page) items-center justify-between px-6 py-6 md:px-20">
+        <a
+          href="#"
+          className="flex items-center gap-2 text-lg font-semibold tracking-tight text-foreground"
+        >
+          <Gem size={20} />
           YeYoung Paeng
         </a>
 
-        <nav className="hidden items-center gap-10 md:flex">
+        <nav className="hidden items-center gap-3 md:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-label font-label text-secondary uppercase opacity-70 transition-opacity hover:opacity-100"
+              className="rounded-button border border-border px-5 py-2.5 text-body font-medium text-foreground transition-colors hover:bg-surface-dim"
             >
               {link.label}
             </a>
