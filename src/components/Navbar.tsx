@@ -29,7 +29,7 @@ export default function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="rounded-button border border-border px-5 py-2.5 text-body font-medium text-content-primary transition-colors hover:bg-surface-secondary"
+              className="inline-flex h-9 items-center justify-center rounded-full border border-border bg-surface-primary px-4 text-body font-semibold text-content-primary transition-colors hover:bg-surface-secondary"
             >
               {link.label}
             </a>
@@ -53,7 +53,7 @@ export default function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="rounded-lg px-2 py-3 text-body text-content-primary"
+              className="rounded-lg px-2 py-3 text-body font-semibold text-content-primary"
               onClick={() => setIsMenuOpen(false)}
             >
               {link.label}

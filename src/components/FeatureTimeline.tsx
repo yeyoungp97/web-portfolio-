@@ -34,10 +34,10 @@ export default function FeatureTimeline() {
   return (
     <section id="archive" className="bg-brand-primary text-content-invert-primary">
       <div className="mx-auto max-w-(--container-page) px-6 py-16 md:px-20 md:py-24">
-        <p className="text-label font-label uppercase opacity-70">
+        <p className="text-body font-semibold opacity-70">
           02 Deep dive — {project.title}
         </p>
-        <h2 className="mt-6 max-w-xl text-h2 font-sans">
+        <h2 className="mt-6 max-w-xl text-h2 font-semibold font-sans text-balance">
           한 프로젝트를 처음부터 끝까지 뜯어봅니다.
         </h2>
 
@@ -49,11 +49,13 @@ export default function FeatureTimeline() {
                   aria-hidden
                   className="absolute top-1 -left-10 flex size-3 -translate-x-1/2 items-center justify-center rounded-full bg-white"
                 />
-                <p className="text-label font-label uppercase opacity-60">
+                <p className="text-body font-semibold opacity-60">
                   {step.number}
                 </p>
-                <h3 className="mt-3 text-h3 font-sans">{step.title}</h3>
-                <p className="mt-2 max-w-md text-body font-sans opacity-80">
+                <h3 className="mt-3 text-h3 font-semibold font-sans text-balance">
+                  {step.title}
+                </h3>
+                <p className="mt-2 max-w-md text-body font-regular font-sans opacity-80">
                   {step.description}
                 </p>
               </li>
@@ -62,7 +64,7 @@ export default function FeatureTimeline() {
 
           <div className="hidden md:block">
             <div className="sticky top-24 flex aspect-[3/4] items-center justify-center rounded-card border border-white/20">
-              <span className="text-label font-label uppercase opacity-60">
+              <span className="text-body font-semibold opacity-60">
                 {project.title} — process visual
               </span>
             </div>
