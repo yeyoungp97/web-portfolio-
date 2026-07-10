@@ -11,21 +11,7 @@ export default function Navbar() {
   const { locale, toggleLocale, t } = useLanguage();
 
   useEffect(() => {
-    let lastY = window.scrollY;
-
-    const handleScroll = () => {
-      const currentY = window.scrollY;
-      if (currentY <= 8) {
-        setIsScrolled(false);
-      } else if (currentY < lastY) {
-        // Scrolling up: expand back to full size immediately.
-        setIsScrolled(false);
-      } else if (currentY > lastY) {
-        setIsScrolled(true);
-      }
-      lastY = currentY;
-    };
-
+    const handleScroll = () => setIsScrolled(window.scrollY > 8);
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);

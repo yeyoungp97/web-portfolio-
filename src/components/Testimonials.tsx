@@ -8,12 +8,12 @@ export default function Testimonials() {
 
   return (
     <section className="bg-surface-primary">
-      <div className="mx-auto max-w-(--container-page) px-6 py-16 md:px-20 md:py-24">
-        <p className="text-body font-semibold text-content-secondary">
+      <div className="mx-auto max-w-(--container-page) py-16 md:py-24">
+        <p className="px-6 text-body font-semibold text-content-secondary md:px-20">
           {t(TESTIMONIALS.eyebrow)}
         </p>
 
-        <div className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-4 [&::-webkit-scrollbar]:hidden">
+        <div className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto px-6 pb-4 md:px-20 [&::-webkit-scrollbar]:hidden">
           {TESTIMONIAL_ITEMS.map((item, index) => (
             <div
               key={index}

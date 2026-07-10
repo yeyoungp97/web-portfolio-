@@ -8,7 +8,7 @@ export default function Footer() {
   const { t } = useLanguage();
 
   return (
-    <div className="sticky bottom-0 z-40">
+    <>
       <section className="bg-surface-primary">
         <div className="mx-auto max-w-(--container-page) px-6 py-16 md:px-20 md:py-24">
           <div className="rounded-3xl bg-brand-primary/15 px-8 py-16 text-content-primary md:px-16 md:py-20">
@@ -61,6 +61,6 @@ export default function Footer() {
           YeYoung Paeng
         </p>
       </footer>
-    </div>
+    </>
   );
 }
