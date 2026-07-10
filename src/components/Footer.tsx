@@ -41,14 +41,14 @@ export default function Footer() {
                 <a
                   key={href}
                   href={href}
-                  className="inline-flex h-9 items-center gap-1.5 rounded-button border border-border px-4 text-body font-semibold text-content-secondary transition-colors hover:border-content-primary hover:text-content-primary"
+                  className="inline-flex h-9 items-center gap-1.5 rounded-button border border-border px-4 text-xs font-semibold text-content-secondary transition-colors hover:border-content-primary hover:text-content-primary"
                 >
                   {t(label)}
                   <ArrowUpRight size={14} />
                 </a>
               ))}
             </div>
-            <span className="text-body font-semibold text-content-secondary">
+            <span className="text-xs font-semibold text-content-secondary">
               © {new Date().getFullYear()} YeYoung Paeng · {t(FOOTER.location)}
             </span>
           </div>

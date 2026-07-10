@@ -17,12 +17,12 @@ export default function Testimonials() {
           {TESTIMONIAL_ITEMS.map((item, index) => (
             <div
               key={index}
-              className="flex w-80 shrink-0 snap-start flex-col justify-between rounded-card border border-border bg-surface-secondary p-8 md:w-96"
+              className="flex w-80 shrink-0 snap-start flex-col justify-between rounded-card bg-surface-secondary/50 p-8 md:w-96"
             >
               <p className="text-h3 font-semibold font-sans text-content-primary text-balance">
                 {t(item.quote)}
               </p>
-              <p className="mt-8 text-body font-semibold text-content-secondary">
+              <p className="mt-8 text-xs font-semibold text-content-secondary">
                 {t(item.attribution)}
               </p>
             </div>
