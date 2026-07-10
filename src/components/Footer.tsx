@@ -13,7 +13,7 @@ export default function Footer() {
         <div className="mx-auto max-w-(--container-page) px-6 py-16 md:px-20 md:py-24">
           <div className="rounded-3xl bg-sage px-8 py-16 text-foreground md:px-16 md:py-20">
             <p className="text-label font-label uppercase opacity-70">
-              04 Get in touch
+              05 Get in touch
             </p>
             <h2 className="mt-6 max-w-xl text-h2 font-sans">
               Let&apos;s build something clear together.
@@ -51,16 +51,16 @@ export default function Footer() {
               ))}
             </div>
             <span className="text-label font-label uppercase text-secondary">
-              © {new Date().getFullYear()} Your Name · Seoul, South Korea
+              © {new Date().getFullYear()} YeYoung Paeng · Seoul, South Korea
             </span>
           </div>
         </div>
 
         <p
           aria-hidden
-          className="pointer-events-none -mb-[3vw] -mt-4 select-none text-center font-sans text-[18vw] leading-none font-bold text-foreground/5"
+          className="pointer-events-none -mb-[3vw] -mt-4 select-none text-center font-sans text-[15vw] leading-none font-bold text-foreground/5"
         >
-          Your Name
+          YeYoung Paeng
         </p>
       </footer>
     </>

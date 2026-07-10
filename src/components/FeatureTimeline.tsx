@@ -1,46 +1,44 @@
-type Step = {
-  number: string;
-  title: string;
-  description: string;
-};
+import { PROJECTS } from "@/lib/projects";
 
-const STEPS: Step[] = [
+const STEPS = [
   {
-    number: "01a",
+    number: "02a",
     title: "Discover",
     description: "리서치로 진짜 문제를 정의합니다.",
   },
   {
-    number: "01b",
+    number: "02b",
     title: "Define",
     description: "정의된 문제를 기준으로 우선순위를 정합니다.",
   },
   {
-    number: "01c",
+    number: "02c",
     title: "Design",
     description: "사용자 흐름과 인터페이스를 촘촘하게 설계합니다.",
   },
   {
-    number: "01d",
+    number: "02d",
     title: "Validate",
     description: "프로토타입으로 가설을 빠르게 검증합니다.",
   },
   {
-    number: "02",
+    number: "02e",
     title: "Ship",
     description: "완성도 있게 다듬어 릴리즈하고, 결과를 함께 돌아봅니다.",
   },
 ];
 
 export default function FeatureTimeline() {
+  const project = PROJECTS[1];
+
   return (
-    <section id="work" className="bg-accent text-inverse">
+    <section id="archive" className="bg-accent text-inverse">
       <div className="mx-auto max-w-(--container-page) px-6 py-16 md:px-20 md:py-24">
         <p className="text-label font-label uppercase opacity-70">
-          02 Process
+          02 Deep dive — {project.title}
         </p>
         <h2 className="mt-6 max-w-xl text-h2 font-sans">
-          Built through a repeatable process.
+          한 프로젝트를 처음부터 끝까지 뜯어봅니다.
         </h2>
 
         <div className="mt-16 grid gap-12 md:grid-cols-[1fr_360px] md:gap-16">
@@ -65,7 +63,7 @@ export default function FeatureTimeline() {
           <div className="hidden md:block">
             <div className="sticky top-24 flex aspect-[3/4] items-center justify-center rounded-card border border-white/20">
               <span className="text-label font-label uppercase opacity-60">
-                Process visual
+                {project.title} — process visual
               </span>
             </div>
           </div>

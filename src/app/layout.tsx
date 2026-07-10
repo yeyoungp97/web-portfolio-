@@ -13,8 +13,8 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "포트폴리오 | Your Name",
-  description: "UX 디자이너 포트폴리오",
+  title: "포트폴리오 | YeYoung Paeng",
+  description: "UX 디자이너 YeYoung Paeng의 포트폴리오",
 };
 
 export default function RootLayout({
