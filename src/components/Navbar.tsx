@@ -14,11 +14,11 @@ export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md">
+    <header className="sticky top-0 z-50 bg-surface-primary/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-(--container-page) items-center justify-between px-6 py-6 md:px-20">
         <a
           href="#"
-          className="flex items-center gap-2 text-lg font-semibold tracking-tight text-foreground"
+          className="flex items-center gap-2 text-lg font-semibold tracking-tight text-content-primary"
         >
           <Gem size={20} />
           YeYoung Paeng
@@ -29,7 +29,7 @@ export default function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="rounded-button border border-border px-5 py-2.5 text-body font-medium text-foreground transition-colors hover:bg-surface-dim"
+              className="rounded-button border border-border px-5 py-2.5 text-body font-medium text-content-primary transition-colors hover:bg-surface-secondary"
             >
               {link.label}
             </a>
@@ -40,7 +40,7 @@ export default function Navbar() {
           type="button"
           aria-label="Toggle navigation menu"
           aria-expanded={isMenuOpen}
-          className="text-foreground md:hidden"
+          className="text-content-primary md:hidden"
           onClick={() => setIsMenuOpen((open) => !open)}
         >
           {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -48,12 +48,12 @@ export default function Navbar() {
       </div>
 
       {isMenuOpen && (
-        <nav className="flex flex-col gap-1 border-t border-border bg-background px-6 py-4 md:hidden">
+        <nav className="flex flex-col gap-1 border-t border-border bg-surface-primary px-6 py-4 md:hidden">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="rounded-lg px-2 py-3 text-body text-foreground"
+              className="rounded-lg px-2 py-3 text-body text-content-primary"
               onClick={() => setIsMenuOpen(false)}
             >
               {link.label}

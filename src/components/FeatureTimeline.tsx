@@ -32,7 +32,7 @@ export default function FeatureTimeline() {
   const project = PROJECTS[1];
 
   return (
-    <section id="archive" className="bg-accent text-inverse">
+    <section id="archive" className="bg-brand-primary text-content-invert-primary">
       <div className="mx-auto max-w-(--container-page) px-6 py-16 md:px-20 md:py-24">
         <p className="text-label font-label uppercase opacity-70">
           02 Deep dive — {project.title}
@@ -47,7 +47,7 @@ export default function FeatureTimeline() {
               <li key={step.number} className="relative pb-14 last:pb-0">
                 <span
                   aria-hidden
-                  className="absolute top-1 -left-10 flex size-3 -translate-x-1/2 items-center justify-center rounded-full bg-inverse"
+                  className="absolute top-1 -left-10 flex size-3 -translate-x-1/2 items-center justify-center rounded-full bg-white"
                 />
                 <p className="text-label font-label uppercase opacity-60">
                   {step.number}
