@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Gem, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
 import { NAV_LINKS } from "@/lib/content";
 
@@ -27,7 +27,7 @@ export default function Navbar() {
     >
       <div
         className={`mx-auto flex max-w-(--container-page) items-center justify-between px-6 transition-[padding] duration-300 md:px-20 ${
-          isScrolled ? "py-3" : "py-6"
+          isScrolled ? "py-3" : "py-9"
         }`}
       >
         <a
@@ -36,7 +36,9 @@ export default function Navbar() {
             isScrolled ? "gap-0" : "gap-2"
           }`}
         >
-          <Gem size={20} />
+          <span className="flex size-7 shrink-0 items-center justify-center rounded-lg bg-content-primary text-[11px] font-semibold tracking-tight text-content-invert-primary">
+            YP
+          </span>
           <span
             className={`overflow-hidden whitespace-nowrap transition-all duration-300 ${
               isScrolled ? "max-w-0 opacity-0" : "max-w-[220px] opacity-100"
@@ -70,7 +72,7 @@ export default function Navbar() {
               isScrolled ? "px-1.5 text-xs" : "px-2 text-nav"
             }`}
           >
-            {locale === "ko" ? "EN" : "한글"}
+            {locale === "ko" ? "한글" : "Eng"}
           </button>
         </nav>
 
@@ -105,7 +107,7 @@ export default function Navbar() {
             }}
             className="rounded-lg px-2 py-3 text-left text-nav font-semibold text-content-secondary"
           >
-            {locale === "ko" ? "EN" : "한글"}
+            {locale === "ko" ? "한글" : "Eng"}
           </button>
         </nav>
       )}
