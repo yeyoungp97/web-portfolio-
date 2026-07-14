@@ -58,6 +58,11 @@ export const PROJECT_GRID = {
     ko: "자세히 살펴볼 만한 프로젝트들입니다.",
   },
   viewCaseStudy: { en: "View case study", ko: "케이스 스터디 보기" },
+  viewAllProjects: { en: "View all projects", ko: "전체 프로젝트 보기" },
+} satisfies Record<string, Bilingual>;
+
+export const ALL_PROJECTS = {
+  heading: { en: "All projects", ko: "전체 프로젝트" },
 } satisfies Record<string, Bilingual>;
 
 export const PROJECT_DEEP_DIVE = {

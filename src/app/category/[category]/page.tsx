@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { CATEGORIES, getCategoryBySlug, getProjectsByCategory } from "@/lib/projects";
-import CategoryPageContent from "@/components/CategoryPageContent";
+import ProjectListPageContent from "@/components/ProjectListPageContent";
 
 export function generateStaticParams() {
   return CATEGORIES.map((category) => ({ category: category.slug }));
@@ -20,5 +20,5 @@ export default async function CategoryPage({
 
   const projects = getProjectsByCategory(slug);
 
-  return <CategoryPageContent category={category} projects={projects} />;
+  return <ProjectListPageContent heading={category.label} projects={projects} />;
 }

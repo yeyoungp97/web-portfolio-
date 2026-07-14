@@ -2,23 +2,23 @@
 
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
-import { useLanguage } from "@/lib/i18n";
-import type { Category, Project } from "@/lib/projects";
+import { useLanguage, type Bilingual } from "@/lib/i18n";
+import type { Project } from "@/lib/projects";
 import ProjectCard from "@/components/ProjectCard";
 
 const COPY = {
   back: { en: "Back to work", ko: "작업으로 돌아가기" },
   empty: {
-    en: "No projects in this category yet.",
-    ko: "아직 이 분류에 등록된 프로젝트가 없습니다.",
+    en: "No projects yet.",
+    ko: "아직 등록된 프로젝트가 없습니다.",
   },
 };
 
-export default function CategoryPageContent({
-  category,
+export default function ProjectListPageContent({
+  heading,
   projects,
 }: {
-  category: Category;
+  heading: Bilingual;
   projects: Project[];
 }) {
   const { t } = useLanguage();
@@ -35,7 +35,7 @@ export default function CategoryPageContent({
         </Link>
 
         <h1 className="mt-6 text-h1 font-semibold font-sans text-content-primary text-balance">
-          {t(category.label)}
+          {t(heading)}
         </h1>
 
         {projects.length === 0 ? (
