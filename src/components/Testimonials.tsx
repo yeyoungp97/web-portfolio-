@@ -34,11 +34,7 @@ export default function Testimonials() {
     };
 
     measure();
-    firstCardOfSet(MIDDLE_SET)?.scrollIntoView({
-      inline: "start",
-      block: "nearest",
-      behavior: "instant",
-    });
+    track.scrollLeft = middleStart;
 
     // Only correct once the scroll gesture has fully settled, so the jump
     // never fights an in-flight momentum animation.
