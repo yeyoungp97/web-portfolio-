@@ -92,3 +92,7 @@ export function getProjectsByCategory(slug: string): Project[] {
 export function getCategoryBySlug(slug: string): Category | undefined {
   return CATEGORIES.find((category) => category.slug === slug);
 }
+
+export function getProjectById(id: string): Project | undefined {
+  return PROJECTS.find((project) => project.id === id);
+}
