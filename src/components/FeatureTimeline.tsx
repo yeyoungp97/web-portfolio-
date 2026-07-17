@@ -60,7 +60,7 @@ export default function FeatureTimeline() {
             {t(ARCHIVE_TIMELINE.heading)}
           </h2>
 
-          <div className="relative mt-32 flex-1">
+          <div className="relative mt-16 flex-1">
             <AnimatePresence custom={direction}>
               <motion.div
                 key={activeEntry.slug}
