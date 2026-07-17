@@ -40,7 +40,7 @@ export default function Navbar() {
     >
       <div
         className={`mx-auto flex max-w-(--container-page) items-center justify-between px-6 transition-[padding] md:px-20 ${
-          isScrolled ? "duration-150 py-3" : "duration-300 py-9"
+          isScrolled ? "duration-150 py-3" : "duration-300 py-6"
         }`}
       >
         <a
