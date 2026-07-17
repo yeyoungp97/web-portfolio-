@@ -60,7 +60,7 @@ export default function FeatureTimeline() {
             {t(ARCHIVE_TIMELINE.heading)}
           </h2>
 
-          <div className="relative mt-16 flex-1 md:absolute md:inset-0 md:mt-0">
+          <div className="relative mt-16 min-h-0 flex-1 md:absolute md:inset-0 md:mt-0">
             <AnimatePresence custom={direction}>
               <motion.div
                 key={activeEntry.slug}
@@ -72,7 +72,7 @@ export default function FeatureTimeline() {
                 transition={{ duration: 0.5, ease: "easeInOut" }}
                 className="absolute inset-0 grid items-start gap-12 md:grid-cols-[360px_1fr] md:items-center md:gap-16 md:pl-20 md:pr-[112px]"
               >
-                <div className="mx-auto flex aspect-[5/6] w-[75%] items-center justify-center overflow-hidden rounded-card border border-white/20 md:mx-0 md:aspect-[3/4] md:w-auto">
+                <div className="mx-auto flex aspect-[5/6] w-[75%] max-w-[280px] items-center justify-center overflow-hidden rounded-card border border-white/20 md:mx-0 md:aspect-[3/4] md:w-auto md:max-w-none">
                   <span className="text-body font-semibold opacity-60">
                     {activeEntry.year} — {t(ARCHIVE_TIMELINE.visualPlaceholder)}
                   </span>
@@ -80,7 +80,7 @@ export default function FeatureTimeline() {
 
                 <Link
                   href={`/archive/${activeEntry.slug}`}
-                  className="group mx-auto block w-[75%] md:mx-0 md:w-auto"
+                  className="group mx-auto block w-[75%] max-w-[280px] md:mx-0 md:w-auto md:max-w-none"
                 >
                   <p className="text-body font-semibold opacity-60">{activeEntry.year}</p>
                   <h3 className="mt-3 flex items-center gap-1.5 text-h3 font-semibold font-sans text-balance">
