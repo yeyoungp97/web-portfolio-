@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useLanguage } from "@/lib/i18n";
 import { PROJECT_CASE_STUDY } from "@/lib/content";
 import type { Project } from "@/lib/projects";
@@ -8,9 +9,9 @@ export default function ProjectCaseStudy({ project }: { project: Project }) {
   const { t } = useLanguage();
 
   return (
-    <article className="bg-surface-primary">
-      <div className="mx-auto max-w-(--container-page) px-6 py-16 md:px-20 md:py-24">
-        <div className="flex aspect-[2/1] items-center justify-center rounded-3xl bg-surface-secondary">
+    <Link href={`/projects/${project.id}`} className="group block cursor-pointer bg-surface-primary">
+      <article className="mx-auto max-w-(--container-page) px-6 py-16 md:px-20 md:py-24">
+        <div className="flex aspect-[2/1] items-center justify-center rounded-3xl bg-surface-secondary transition-transform duration-400 ease-in-out group-hover:scale-[1.01]">
           <span className="text-body font-semibold text-content-secondary">
             {t(project.title)} — {t(PROJECT_CASE_STUDY.bannerPlaceholder)}
           </span>
@@ -35,7 +36,7 @@ export default function ProjectCaseStudy({ project }: { project: Project }) {
             </p>
           </div>
         </div>
-      </div>
-    </article>
+      </article>
+    </Link>
   );
 }
