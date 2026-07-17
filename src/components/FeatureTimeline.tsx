@@ -54,7 +54,7 @@ export default function FeatureTimeline() {
           activeIndex={activeIndex}
           scrollYProgress={scrollYProgress}
         />
-        <div className="relative mx-auto flex h-full max-w-(--container-page) flex-col px-6 pt-16 pb-24 md:pl-20 md:pr-[112px] md:pt-8 md:pb-36">
+        <div className="relative mx-auto flex h-full max-w-(--container-page) flex-col px-6 pt-16 pb-24 md:pl-20 md:pr-[112px] md:pt-16 md:pb-36">
           <p className="text-body font-semibold opacity-70">{t(ARCHIVE_TIMELINE.eyebrow)}</p>
           <h2 className="mt-3 max-w-xl text-h2 font-semibold font-sans text-balance">
             {t(ARCHIVE_TIMELINE.heading)}
