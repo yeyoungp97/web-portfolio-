@@ -54,13 +54,13 @@ export default function FeatureTimeline() {
           activeIndex={activeIndex}
           scrollYProgress={scrollYProgress}
         />
-        <div className="relative mx-auto flex h-full max-w-(--container-page) flex-col px-6 pt-[clamp(20px,calc(-8.7px_+_9.57vh),64px)] pb-[clamp(20px,calc(-29.57px_+_16.52vh),96px)] md:pl-20 md:pr-[112px] md:pt-[clamp(20px,calc(-8.7px_+_9.57vh),64px)] md:pb-[clamp(20px,calc(-60.9px_+_26.96vh),144px)]">
+        <div className="mx-auto flex h-full max-w-(--container-page) flex-col px-6 pt-[clamp(20px,calc(-8.7px_+_9.57vh),64px)] pb-[clamp(20px,calc(-29.57px_+_16.52vh),96px)] md:pl-20 md:pr-[112px] md:pt-[clamp(20px,calc(-8.7px_+_9.57vh),64px)] md:pb-[clamp(20px,calc(-60.9px_+_26.96vh),144px)]">
           <p className="text-body font-semibold opacity-70">{t(ARCHIVE_TIMELINE.eyebrow)}</p>
           <h2 className="mt-3 max-w-xl text-h2 font-semibold font-sans text-balance">
             {t(ARCHIVE_TIMELINE.heading)}
           </h2>
 
-          <div className="relative mt-12 min-h-0 flex-1 md:absolute md:inset-0 md:mt-0">
+          <div className="relative mt-12 min-h-0 flex-1">
             <AnimatePresence custom={direction}>
               <motion.div
                 key={activeEntry.slug}
@@ -70,7 +70,7 @@ export default function FeatureTimeline() {
                 animate="center"
                 exit="exit"
                 transition={{ duration: 0.5, ease: "easeInOut" }}
-                className="absolute inset-0 grid items-start gap-12 md:grid-cols-[auto_1fr] md:items-center md:gap-16 md:pl-20 md:pr-[112px]"
+                className="absolute inset-0 grid items-start gap-12 md:grid-cols-[auto_1fr] md:items-center md:gap-16"
               >
                 <div className="mx-auto flex aspect-[5/6] w-[clamp(260px,calc(251px_+_11.7vw),345px)] items-center justify-center overflow-hidden rounded-card border border-white/20 md:mx-0 md:aspect-[3/4] md:h-[clamp(220px,calc(50.43px_+_56.52vh),480px)] md:w-auto">
                   <span className="text-body font-semibold opacity-60">
