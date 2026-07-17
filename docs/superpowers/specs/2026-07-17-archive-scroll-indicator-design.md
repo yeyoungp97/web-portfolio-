@@ -43,3 +43,7 @@
 - 클릭/호버로 특정 연도로 스크롤 이동하는 기능은 포함하지 않는다.
 - 아카이브 섹션 외 다른 섹션에는 적용하지 않는다.
 - 연도 데이터, 기존 콘텐츠 전환 애니메이션(방향 반전 포함)은 변경하지 않는다.
+
+## 업데이트: 표시 기준 breakpoint 확장
+
+모바일 레이아웃(비주얼 중앙 정렬 등, [2026-07-17-archive-mobile-visual-center-design.md](2026-07-17-archive-mobile-visual-center-design.md))이 자리잡은 후, 인디케이터를 더 좁은 화면에서도 보여달라는 요청에 따라 표시 기준을 `md`(768px)에서 `460px`로 낮췄다. `hidden md:flex` → `hidden min-[460px]:flex`(위치 오프셋 `md:right-10`은 그대로 유지, 460~767px 구간은 기존 `right-6` 사용).
