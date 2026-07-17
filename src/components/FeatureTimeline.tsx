@@ -54,7 +54,7 @@ export default function FeatureTimeline() {
           activeIndex={activeIndex}
           scrollYProgress={scrollYProgress}
         />
-        <div className="relative mx-auto flex h-full max-w-(--container-page) flex-col px-6 pt-16 pb-24 md:pl-20 md:pr-[112px] md:pt-24 md:pb-36">
+        <div className="relative mx-auto flex h-full max-w-(--container-page) flex-col px-6 pt-16 pb-24 md:pl-20 md:pr-[112px] md:pt-8 md:pb-36">
           <p className="text-body font-semibold opacity-70">{t(ARCHIVE_TIMELINE.eyebrow)}</p>
           <h2 className="mt-6 max-w-xl text-h2 font-semibold font-sans text-balance">
             {t(ARCHIVE_TIMELINE.heading)}
@@ -70,9 +70,9 @@ export default function FeatureTimeline() {
                 animate="center"
                 exit="exit"
                 transition={{ duration: 0.5, ease: "easeInOut" }}
-                className="absolute inset-0 grid gap-12 md:grid-cols-[360px_1fr] md:items-center md:gap-16 md:pl-20 md:pr-[112px]"
+                className="absolute inset-0 grid items-start gap-12 md:grid-cols-[360px_1fr] md:items-center md:gap-16 md:pl-20 md:pr-[112px]"
               >
-                <div className="flex aspect-[3/4] items-center justify-center overflow-hidden rounded-card border border-white/20">
+                <div className="flex aspect-[3/4] max-w-[160px] items-center justify-center overflow-hidden rounded-card border border-white/20 md:max-w-none">
                   <span className="text-body font-semibold opacity-60">
                     {activeEntry.year} — {t(ARCHIVE_TIMELINE.visualPlaceholder)}
                   </span>
