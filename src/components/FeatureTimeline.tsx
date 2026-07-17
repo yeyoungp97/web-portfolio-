@@ -11,6 +11,8 @@ import { ARCHIVE_ENTRIES } from "@/lib/archive";
 export default function FeatureTimeline() {
   const { t } = useLanguage();
   const [activeIndex, setActiveIndex] = useState(0);
+  const [direction, setDirection] = useState(1);
+  const previousIndexRef = useRef(0);
   const sectionRef = useRef<HTMLElement>(null);
 
   const { scrollYProgress } = useScroll({
@@ -23,10 +25,20 @@ export default function FeatureTimeline() {
       ARCHIVE_ENTRIES.length - 1,
       Math.floor(progress * ARCHIVE_ENTRIES.length),
     );
-    setActiveIndex((current) => (current === index ? current : index));
+    if (index !== previousIndexRef.current) {
+      setDirection(index > previousIndexRef.current ? 1 : -1);
+      previousIndexRef.current = index;
+      setActiveIndex(index);
+    }
   });
 
   const activeEntry = ARCHIVE_ENTRIES[activeIndex];
+
+  const entryVariants = {
+    enter: (dir: number) => ({ opacity: 0, y: dir > 0 ? 80 : -80, scale: 0.96 }),
+    center: { opacity: 1, y: 0, scale: 1 },
+    exit: (dir: number) => ({ opacity: 0, y: dir > 0 ? -80 : 80, scale: 0.98 }),
+  };
 
   return (
     <section
@@ -43,12 +55,14 @@ export default function FeatureTimeline() {
           </h2>
 
           <div className="relative mt-16 flex-1">
-            <AnimatePresence>
+            <AnimatePresence custom={direction}>
               <motion.div
                 key={activeEntry.slug}
-                initial={{ opacity: 0, y: 80, scale: 0.96 }}
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                exit={{ opacity: 0, y: -80, scale: 0.98 }}
+                custom={direction}
+                variants={entryVariants}
+                initial="enter"
+                animate="center"
+                exit="exit"
                 transition={{ duration: 0.5, ease: "easeInOut" }}
                 className="absolute inset-0 grid gap-12 md:grid-cols-[360px_1fr] md:items-center md:gap-16"
               >
