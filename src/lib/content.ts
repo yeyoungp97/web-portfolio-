@@ -23,7 +23,7 @@ export const PROJECT_CASE_STUDY = {
   problemLabel: { en: "00 Problem", ko: "00 문제" },
   solutionLabel: { en: "01 Solution", ko: "01 해결" },
   bannerPlaceholder: { en: "banner placeholder", ko: "배너 플레이스홀더" },
-  backToProjects: { en: "Back to projects", ko: "프로젝트 목록으로 돌아가기" },
+  backToProjects: { en: "Back to projects", ko: "프로젝트 목록 보기" },
 } satisfies Record<string, Bilingual>;
 
 export const ARCHIVE_TIMELINE = {
