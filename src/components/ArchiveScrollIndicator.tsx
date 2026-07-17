@@ -19,7 +19,8 @@ export default function ArchiveScrollIndicator({
 }) {
   const markerTop = useTransform(scrollYProgress, (progress) => {
     const scaled = progress * entryCount;
-    const segmentProgress = scaled - Math.floor(scaled);
+    const flooredIndex = Math.min(entryCount - 1, Math.floor(scaled));
+    const segmentProgress = Math.min(1, scaled - flooredIndex);
     const travel = PILL_HEIGHT - MARKER_INSET * 2 - MARKER_SIZE;
     return MARKER_INSET + segmentProgress * travel;
   });
