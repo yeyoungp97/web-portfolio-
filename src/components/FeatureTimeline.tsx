@@ -7,6 +7,7 @@ import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
 import { ARCHIVE_TIMELINE } from "@/lib/content";
 import { ARCHIVE_ENTRIES } from "@/lib/archive";
+import ArchiveScrollIndicator from "@/components/ArchiveScrollIndicator";
 
 export default function FeatureTimeline() {
   const { t } = useLanguage();
@@ -48,6 +49,11 @@ export default function FeatureTimeline() {
       style={{ height: `${ARCHIVE_ENTRIES.length * 100}vh` }}
     >
       <div className="sticky top-20 h-[calc(100vh-80px)] overflow-hidden">
+        <ArchiveScrollIndicator
+          entryCount={ARCHIVE_ENTRIES.length}
+          activeIndex={activeIndex}
+          scrollYProgress={scrollYProgress}
+        />
         <div className="mx-auto flex h-full max-w-(--container-page) flex-col px-6 py-24 md:px-20 md:py-36">
           <p className="text-body font-semibold opacity-70">{t(ARCHIVE_TIMELINE.eyebrow)}</p>
           <h2 className="mt-6 max-w-xl text-h2 font-semibold font-sans text-balance">
