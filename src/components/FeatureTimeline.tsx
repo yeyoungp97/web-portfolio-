@@ -70,9 +70,9 @@ export default function FeatureTimeline() {
                 animate="center"
                 exit="exit"
                 transition={{ duration: 0.5, ease: "easeInOut" }}
-                className="absolute inset-0 grid items-start gap-12 md:grid-cols-[360px_1fr] md:items-center md:gap-16 md:pl-20 md:pr-[112px]"
+                className="absolute inset-0 grid items-start gap-12 md:grid-cols-[auto_1fr] md:items-center md:gap-16 md:pl-20 md:pr-[112px]"
               >
-                <div className="mx-auto flex aspect-[5/6] w-[clamp(260px,calc(251px_+_11.7vw),345px)] items-center justify-center overflow-hidden rounded-card border border-white/20 md:mx-0 md:aspect-[3/4] md:w-auto">
+                <div className="mx-auto flex aspect-[5/6] w-[clamp(260px,calc(251px_+_11.7vw),345px)] items-center justify-center overflow-hidden rounded-card border border-white/20 md:mx-0 md:aspect-[3/4] md:h-[clamp(220px,calc(50.43px_+_56.52vh),480px)] md:w-auto">
                   <span className="text-body font-semibold opacity-60">
                     {activeEntry.year} — {t(ARCHIVE_TIMELINE.visualPlaceholder)}
                   </span>
