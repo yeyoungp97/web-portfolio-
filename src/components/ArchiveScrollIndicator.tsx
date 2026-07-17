@@ -28,7 +28,7 @@ export default function ArchiveScrollIndicator({
   return (
     <div
       aria-hidden="true"
-      className="absolute top-1/2 right-6 hidden -translate-y-1/2 flex-col items-center gap-2.5 md:right-10 md:flex"
+      className="absolute top-1/2 right-6 hidden -translate-y-1/2 flex-col items-center gap-2.5 min-[460px]:flex md:right-10"
     >
       {Array.from({ length: entryCount }, (_, index) => {
         const isActive = index === activeIndex;
