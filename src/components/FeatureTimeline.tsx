@@ -72,13 +72,16 @@ export default function FeatureTimeline() {
                 transition={{ duration: 0.5, ease: "easeInOut" }}
                 className="absolute inset-0 grid items-start gap-12 md:grid-cols-[360px_1fr] md:items-center md:gap-16 md:pl-20 md:pr-[112px]"
               >
-                <div className="flex aspect-[3/4] max-w-[160px] items-center justify-center overflow-hidden rounded-card border border-white/20 md:max-w-none">
+                <div className="mx-auto flex aspect-[3/4] max-w-[240px] items-center justify-center overflow-hidden rounded-card border border-white/20 md:mx-0 md:max-w-none">
                   <span className="text-body font-semibold opacity-60">
                     {activeEntry.year} — {t(ARCHIVE_TIMELINE.visualPlaceholder)}
                   </span>
                 </div>
 
-                <Link href={`/archive/${activeEntry.slug}`} className="group block">
+                <Link
+                  href={`/archive/${activeEntry.slug}`}
+                  className="group mx-auto block max-w-[240px] md:mx-0 md:max-w-none"
+                >
                   <p className="text-body font-semibold opacity-60">{activeEntry.year}</p>
                   <h3 className="mt-3 flex items-center gap-1.5 text-h3 font-semibold font-sans text-balance">
                     {t(activeEntry.title)}
