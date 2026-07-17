@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
@@ -13,6 +13,7 @@ export default function FeatureTimeline() {
   const { t } = useLanguage();
   const [activeIndex, setActiveIndex] = useState(0);
   const [direction, setDirection] = useState(1);
+  const [isStuck, setIsStuck] = useState(false);
   const previousIndexRef = useRef(0);
   const sectionRef = useRef<HTMLElement>(null);
 
@@ -20,6 +21,17 @@ export default function FeatureTimeline() {
     target: sectionRef,
     offset: ["start start", "end end"],
   });
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (!sectionRef.current) return;
+      setIsStuck(sectionRef.current.getBoundingClientRect().top <= 80);
+    };
+
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   useMotionValueEvent(scrollYProgress, "change", (progress) => {
     const index = Math.min(
@@ -54,7 +66,13 @@ export default function FeatureTimeline() {
           activeIndex={activeIndex}
           scrollYProgress={scrollYProgress}
         />
-        <div className="mx-auto flex h-full max-w-(--container-page) flex-col px-6 pt-[clamp(20px,calc(12.17px_+_2.61vh),32px)] pb-[clamp(20px,calc(-29.57px_+_16.52vh),96px)] md:pl-20 md:pr-[112px] md:pt-[clamp(20px,calc(12.17px_+_2.61vh),32px)] md:pb-[clamp(20px,calc(-60.9px_+_26.96vh),144px)]">
+        <div
+          className={`mx-auto flex h-full max-w-(--container-page) flex-col px-6 pb-[clamp(20px,calc(-29.57px_+_16.52vh),96px)] md:pl-20 md:pr-[112px] md:pb-[clamp(20px,calc(-60.9px_+_26.96vh),144px)] ${
+            isStuck
+              ? "pt-[clamp(20px,calc(12.17px_+_2.61vh),32px)] md:pt-[clamp(20px,calc(12.17px_+_2.61vh),32px)]"
+              : "pt-[clamp(20px,calc(-8.7px_+_9.57vh),64px)] md:pt-[clamp(20px,calc(-8.7px_+_9.57vh),64px)]"
+          }`}
+        >
           <p className="text-body font-semibold opacity-70">{t(ARCHIVE_TIMELINE.eyebrow)}</p>
           <h2 className="mt-3 max-w-xl text-h2 font-semibold font-sans text-balance">
             {t(ARCHIVE_TIMELINE.heading)}
