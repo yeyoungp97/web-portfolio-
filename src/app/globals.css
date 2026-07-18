@@ -23,7 +23,7 @@
   --color-content-invert-primary: #fff;
   --color-surface-primary: #f3f3f0;
   --color-surface-secondary: #e6e5e0;
-  --color-thumbnail: #a6afa2;
+  --color-thumbnail: #BBCBC0;
   --color-border: #1a1a1a1a;
 
   /* PP Mori is a paid commercial font (Pangram Pangram) — not
@@ -49,6 +49,10 @@
   --text-h3: 15px;
   --text-h3--line-height: 1.3;
   --text-h3--letter-spacing: -0.01em;
+
+  --text-md: 19px;
+  --text-md--line-height: 1.4;
+  --text-md--letter-spacing: -0.015em;
 
   --text-body: 15px;
   --text-body--line-height: 1.6;

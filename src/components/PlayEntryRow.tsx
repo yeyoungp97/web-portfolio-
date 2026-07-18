@@ -11,10 +11,10 @@ export default function PlayEntryRow({ entry }: { entry: PlayEntry }) {
       <div className="grid grid-cols-1 gap-6 rounded-card px-6 py-10 transition-colors duration-200 hover:bg-surface-secondary md:grid-cols-2 md:gap-10 md:py-16">
         <div className="flex flex-col justify-between">
           <div>
-            <h3 className="text-h2 font-semibold font-sans text-content-primary text-balance">
+            <h3 className="text-md font-semibold font-sans text-content-primary text-balance">
               {t(entry.title)}
             </h3>
-            <p className="mt-4 text-body font-regular text-content-secondary text-balance">
+            <p className="mt-4 text-md font-regular text-content-secondary text-balance">
               {t(entry.description)}
             </p>
           </div>
