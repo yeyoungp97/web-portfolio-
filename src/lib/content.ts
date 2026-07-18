@@ -1,10 +1,10 @@
 import type { Bilingual } from "@/lib/i18n";
 
 export const NAV_LINKS: { label: Bilingual; href: string }[] = [
-  { label: { en: "Work", ko: "작업" }, href: "#work" },
-  { label: { en: "Project", ko: "프로젝트" }, href: "#project" },
-  { label: { en: "Archive", ko: "아카이브" }, href: "#archive" },
-  { label: { en: "About Me", ko: "소개" }, href: "#about" },
+  { label: { en: "Project", ko: "프로젝트" }, href: "/projects" },
+  { label: { en: "Play", ko: "플레이" }, href: "/play" },
+  { label: { en: "Archive", ko: "아카이브" }, href: "/archive" },
+  { label: { en: "About Me", ko: "소개" }, href: "/about" },
 ];
 
 export const HERO = {
@@ -23,16 +23,7 @@ export const PROJECT_CASE_STUDY = {
   problemLabel: { en: "00 Problem", ko: "00 문제" },
   solutionLabel: { en: "01 Solution", ko: "01 해결" },
   bannerPlaceholder: { en: "banner placeholder", ko: "배너 플레이스홀더" },
-  backToProjects: { en: "Back to projects", ko: "프로젝트 목록 보기" },
-} satisfies Record<string, Bilingual>;
-
-export const ARCHIVE_TIMELINE = {
-  eyebrow: { en: "02 Archive", ko: "02 아카이브" },
-  heading: {
-    en: "A year-by-year record of what I've worked on.",
-    ko: "연도별로 걸어온 과정을 기록합니다.",
-  },
-  visualPlaceholder: { en: "archive visual", ko: "아카이브 비주얼" },
+  backToProjects: { en: "Go to projects", ko: "프로젝트 목록 보기" },
 } satisfies Record<string, Bilingual>;
 
 export const TESTIMONIALS = {
@@ -66,15 +57,6 @@ export const ALL_PROJECTS = {
   heading: { en: "All projects", ko: "전체 프로젝트" },
 } satisfies Record<string, Bilingual>;
 
-export const PROJECT_DEEP_DIVE = {
-  eyebrowPrefix: { en: "04 Key learnings —", ko: "04 배운 점 —" },
-  heading: {
-    en: "What I keep is the process, not just the result.",
-    ko: "결과보다 과정에서 배운 것을 남깁니다.",
-  },
-  visualPlaceholder: { en: "detail visual", ko: "디테일 비주얼" },
-} satisfies Record<string, Bilingual>;
-
 export const METHOD_COLUMNS: Bilingual[][] = [
   [
     { en: "User interviews", ko: "사용자 인터뷰" },
@@ -89,6 +71,14 @@ export const METHOD_COLUMNS: Bilingual[][] = [
     { en: "Metrics tracking", ko: "지표 추적" },
   ],
 ];
+
+export const ABOUT_ME = {
+  heading: { en: "About Me", ko: "저에 대해" },
+  intro: {
+    en: "[About intro placeholder] — to be replaced with a real self-introduction.",
+    ko: "[소개 인트로 플레이스홀더] — 실제 자기소개 문장으로 교체 예정입니다.",
+  },
+} satisfies Record<string, Bilingual>;
 
 export const FOOTER = {
   eyebrow: { en: "05 Get in touch", ko: "05 연락하기" },
