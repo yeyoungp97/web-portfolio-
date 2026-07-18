@@ -58,7 +58,7 @@ export default function PlayEntryRow({ entry }: { entry: PlayEntry }) {
 
   return (
     <div className="border-t border-border">
-      <div className="grid grid-cols-1 gap-6 rounded-card px-6 py-10 transition-colors duration-200 hover:bg-surface-secondary md:grid-cols-2 md:items-stretch md:gap-10 md:py-16">
+      <div className="grid grid-cols-1 gap-6 rounded-card px-6 py-10 transition-colors duration-200 hover:bg-surface-secondary md:grid-cols-2 md:gap-10 md:py-16">
         <div className="flex flex-col justify-between">
           <div>
             <h3 className="text-h2 font-semibold font-sans text-content-primary text-balance">
@@ -72,7 +72,7 @@ export default function PlayEntryRow({ entry }: { entry: PlayEntry }) {
             {t(entry.date)}
           </p>
         </div>
-        <div className="flex aspect-[2/1] items-center justify-center rounded-3xl bg-thumbnail p-6 text-center md:aspect-auto md:h-full">
+        <div className="flex aspect-[2/1] items-center justify-center rounded-3xl bg-thumbnail p-6 text-center">
           <span className="text-h2 font-semibold font-sans text-content-primary text-balance">
             {t(entry.thumbnailLabel)}
           </span>
@@ -119,7 +119,7 @@ import PlayEntryRow from "@/components/PlayEntryRow";
 
 **텍스트 색상**: 썸네일 배경(`#a6afa2`)과 흰색 텍스트의 명도 대비가 WCAG AA 기준(2.3:1)에 미달해, 기존 토큰 `--color-content-primary`(#1a1a1a, 대비 약 7.7:1)를 재사용하는 것으로 조정했다.
 
-**높이 정렬**: 데스크톱(`md:` 이상)에서는 CSS grid의 기본 `items-stretch` 동작으로 오른쪽 썸네일이 왼쪽 텍스트 컬럼과 같은 높이로 늘어나며(`md:h-full`, `md:aspect-auto`로 고정 비율 해제), 왼쪽 텍스트 컬럼은 `flex flex-col justify-between`으로 날짜를 하단에 고정해 썸네일 하단과 높이가 맞는다. 모바일에서는 세로로 쌓이므로 썸네일에 `aspect-[2/1]` 고정 비율을 적용한다.
+**썸네일 비율**: 프로젝트 화면의 이미지 플레이스홀더(`ProjectCard.tsx`, `ProjectDetailContent.tsx`)와 동일하게, 모바일/데스크톱 모든 브레이크포인트에서 `aspect-[2/1]` 고정 비율을 유지한다. 데스크톱에서 텍스트 컬럼이 더 길어도 썸네일 높이는 늘어나지 않는다 (왼쪽 텍스트 컬럼은 `flex flex-col justify-between`으로 날짜를 하단에 고정하지만, 썸네일과의 높이 일치는 더 이상 보장하지 않는다 — 비율 일관성을 우선한 결정).
 
 ## 테스트/검증 계획
 
