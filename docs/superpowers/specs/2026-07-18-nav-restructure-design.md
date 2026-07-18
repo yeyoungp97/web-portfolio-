@@ -55,9 +55,8 @@
 ## 4. 신규 페이지 스캐폴드
 
 ### `/projects` (기존 페이지 확장)
-- 기존 `ProjectListPageContent` 유지
-- 상단에 카테고리 필터 링크 행 추가 (`WorkCategories`의 마크업을 이 페이지 전용으로 통합)
-- "Back to work" 링크 문구는 더 이상 맞지 않으므로 제거하거나 "Home"으로 수정 (홈이 Hero만 남으므로)
+- 공유 컴포넌트 `ProjectListPageContent.tsx`에 카테고리 필터 링크 행을 추가 (`WorkCategories`의 마크업 이관). `/category/[slug]`도 같은 컴포넌트를 쓰므로 두 라우트 모두에서 필터 행이 보임 — 카테고리 페이지 안에서도 다른 카테고리로 바로 전환 가능해지는 부수 효과이며 의도한 동작
+- "Back to work" 링크 문구는 더 이상 맞지 않으므로 "Back to home"/"홈으로 돌아가기"로 수정 (href는 `/` 그대로)
 
 ### `/play` (신규)
 - `lib/play.ts` 신설: 플레이스홀더 엔트리 2~3개 (title/description bilingual), 기존 `PROJECTS`/`ARCHIVE_ENTRIES` placeholder 주석 컨벤션 따름
@@ -80,6 +79,8 @@
 - `src/components/FeatureTimeline.tsx`
 - `src/components/ArchiveScrollIndicator.tsx`
 - `src/components/ProjectDeepDive.tsx`
+- `src/components/ProjectGrid.tsx` — 홈에서 제거되면 다른 사용처 없음. `/projects`가 이미 동일 목적의 전체 목록 페이지로 존재
+- `src/components/WorkCategories.tsx` — 마크업은 `ProjectListPageContent.tsx`로 이관되므로 원본 컴포넌트는 중복
 - `src/app/archive/` (기존 `[slug]` 라우트 전체) — `/archive`는 신규 페이지로 재생성
 
 `content.ts` 상수 정리 (사용처 확인 완료):
