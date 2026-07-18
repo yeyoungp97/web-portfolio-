@@ -72,7 +72,7 @@ export default function PlayEntryRow({ entry }: { entry: PlayEntry }) {
             {t(entry.date)}
           </p>
         </div>
-        <div className="flex aspect-[2/1] items-center justify-center rounded-3xl bg-play-thumbnail p-6 text-center md:aspect-auto md:h-full">
+        <div className="flex aspect-[2/1] items-center justify-center rounded-3xl bg-thumbnail p-6 text-center md:aspect-auto md:h-full">
           <span className="text-h2 font-semibold font-sans text-content-invert-primary text-balance">
             {t(entry.thumbnailLabel)}
           </span>
@@ -110,7 +110,7 @@ import PlayEntryRow from "@/components/PlayEntryRow";
 **신규 색상 토큰** — [globals.css](../../../src/app/globals.css) `@theme` 블록에 추가:
 
 ```css
---color-play-thumbnail: #a6afa2;
+--color-thumbnail: #a6afa2;
 ```
 
 참고 이미지의 세이지그린 톤에 근접한 값이다. 기존 `--color-surface-secondary`(#e6e5e0, 중립 회색)와는 별개의 값으로, Play 썸네일 플레이스홀더에만 쓰인다.
