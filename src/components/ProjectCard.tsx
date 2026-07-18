@@ -13,7 +13,7 @@ export default function ProjectCard({ project }: { project: Project }) {
   return (
     <Link
       href={`/projects/${project.id}`}
-      className="group block overflow-hidden rounded-card border border-border bg-surface-primary transition-[border-color,box-shadow] duration-400 ease-in-out hover:border-content-primary hover:shadow-card-hover"
+      className="group block overflow-hidden rounded-card border border-border bg-surface-primary transition-[border-color,box-shadow] duration-400 ease-in-out hover:border-content-primary/50 hover:shadow-card-hover"
     >
       <div className="aspect-[2/1] overflow-hidden bg-surface-secondary">
         <div className="flex h-full w-full items-center justify-center transition-transform duration-400 ease-in-out group-hover:scale-[1.03]">
