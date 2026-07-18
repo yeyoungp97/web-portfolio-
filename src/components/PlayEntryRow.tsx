@@ -23,7 +23,7 @@ export default function PlayEntryRow({ entry }: { entry: PlayEntry }) {
           </p>
         </div>
         <div className="flex aspect-[2/1] items-center justify-center rounded-3xl bg-thumbnail p-6 text-center md:aspect-auto md:h-full">
-          <span className="text-h2 font-semibold font-sans text-content-invert-primary text-balance">
+          <span className="text-h2 font-semibold font-sans text-content-primary text-balance">
             {t(entry.thumbnailLabel)}
           </span>
         </div>
