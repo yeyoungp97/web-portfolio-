@@ -73,7 +73,7 @@ export default function PlayEntryRow({ entry }: { entry: PlayEntry }) {
           </p>
         </div>
         <div className="flex aspect-[2/1] items-center justify-center rounded-3xl bg-thumbnail p-6 text-center md:aspect-auto md:h-full">
-          <span className="text-h2 font-semibold font-sans text-content-invert-primary text-balance">
+          <span className="text-h2 font-semibold font-sans text-content-primary text-balance">
             {t(entry.thumbnailLabel)}
           </span>
         </div>
@@ -117,7 +117,7 @@ import PlayEntryRow from "@/components/PlayEntryRow";
 
 **텍스트 크기**: 제목은 기존 카드가 쓰던 `text-h3`(15px, body와 동일 크기)가 아니라 `text-h2`(23px)를 사용한다 — 참고 이미지의 굵고 큰 제목감에 맞춘 판단. 날짜는 `text-xs`(11px, 이 프로젝트에서 카드 본문/footer 메타 정보에 이미 쓰이는 가장 작은 크기)를 사용한다.
 
-**흰 텍스트**: 썸네일 안 텍스트는 기존 토큰 `--color-content-invert-primary`(#fff)를 재사용한다.
+**텍스트 색상**: 썸네일 배경(`#a6afa2`)과 흰색 텍스트의 명도 대비가 WCAG AA 기준(2.3:1)에 미달해, 기존 토큰 `--color-content-primary`(#1a1a1a, 대비 약 7.7:1)를 재사용하는 것으로 조정했다.
 
 **높이 정렬**: 데스크톱(`md:` 이상)에서는 CSS grid의 기본 `items-stretch` 동작으로 오른쪽 썸네일이 왼쪽 텍스트 컬럼과 같은 높이로 늘어나며(`md:h-full`, `md:aspect-auto`로 고정 비율 해제), 왼쪽 텍스트 컬럼은 `flex flex-col justify-between`으로 날짜를 하단에 고정해 썸네일 하단과 높이가 맞는다. 모바일에서는 세로로 쌓이므로 썸네일에 `aspect-[2/1]` 고정 비율을 적용한다.
 
