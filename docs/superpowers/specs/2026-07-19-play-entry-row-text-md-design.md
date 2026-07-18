@@ -20,10 +20,10 @@
 
 ## 디자인 상세
 
-**새 토큰**: `globals.css`의 `@theme` 블록, `--text-h3` 선언과 `--text-body` 선언 사이에 추가한다 (크기 순서상 h2(23)와 h3/body(15) 사이에 위치하는 것이 자연스러움):
+**새 토큰**: `globals.css`의 `@theme` 블록, `--text-h2` 선언과 `--text-h3` 선언 사이에 추가한다 — 파일 전체가 크기 내림차순(40/23/15/12/11)으로 정렬돼 있으므로 19px는 h2(23)와 h3(15) 사이가 정렬 순서상 맞다. 다른 토큰(`--text-nav`, `--text-xs`)처럼 용도를 설명하는 인라인 주석도 함께 남긴다:
 
 ```css
---text-md: 19px;
+--text-md: 19px; /* text-h2와 text-body의 중간값 — /play 리스트 항목 제목/설명 크기 통일용 */
 --text-md--line-height: 1.4;
 --text-md--letter-spacing: -0.015em;
 ```
