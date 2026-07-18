@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
 import { NAV_LINKS } from "@/lib/content";
@@ -43,8 +44,8 @@ export default function Navbar() {
           isScrolled ? "duration-150 py-3" : "duration-300 py-6"
         }`}
       >
-        <a
-          href="#"
+        <Link
+          href="/"
           className={`flex items-center text-lg font-semibold tracking-tight text-content-primary transition-all ${
             isScrolled ? "duration-150 gap-0" : "duration-300 gap-2"
           }`}
@@ -61,7 +62,7 @@ export default function Navbar() {
           >
             YeYoung Paeng
           </span>
-        </a>
+        </Link>
 
         <nav
           className={`hidden items-center transition-all md:flex ${
@@ -69,7 +70,7 @@ export default function Navbar() {
           }`}
         >
           {NAV_LINKS.map((link) => (
-            <a
+            <Link
               key={link.href}
               href={link.href}
               className={`inline-flex items-center justify-center rounded-full border border-border bg-surface-primary/60 font-semibold text-content-primary transition-all hover:bg-surface-secondary ${
@@ -77,7 +78,7 @@ export default function Navbar() {
               }`}
             >
               {t(link.label)}
-            </a>
+            </Link>
           ))}
           <button
             type="button"
@@ -105,14 +106,14 @@ export default function Navbar() {
       {isMenuOpen && (
         <nav className="flex flex-col gap-1 border-t border-border bg-surface-primary px-6 py-4 md:hidden">
           {NAV_LINKS.map((link) => (
-            <a
+            <Link
               key={link.href}
               href={link.href}
               className="rounded-lg px-2 py-3 text-nav font-semibold text-content-primary"
               onClick={() => setIsMenuOpen(false)}
             >
               {t(link.label)}
-            </a>
+            </Link>
           ))}
           <button
             type="button"

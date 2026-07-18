@@ -1,10 +1,10 @@
 import type { Bilingual } from "@/lib/i18n";
 
 export const NAV_LINKS: { label: Bilingual; href: string }[] = [
-  { label: { en: "Work", ko: "작업" }, href: "#work" },
-  { label: { en: "Project", ko: "프로젝트" }, href: "#project" },
-  { label: { en: "Archive", ko: "아카이브" }, href: "#archive" },
-  { label: { en: "About Me", ko: "소개" }, href: "#about" },
+  { label: { en: "Project", ko: "프로젝트" }, href: "/projects" },
+  { label: { en: "Play", ko: "플레이" }, href: "/play" },
+  { label: { en: "Archive", ko: "아카이브" }, href: "/archive" },
+  { label: { en: "About Me", ko: "소개" }, href: "/about" },
 ];
 
 export const HERO = {
@@ -89,6 +89,14 @@ export const METHOD_COLUMNS: Bilingual[][] = [
     { en: "Metrics tracking", ko: "지표 추적" },
   ],
 ];
+
+export const ABOUT_ME = {
+  heading: { en: "About Me", ko: "저에 대해" },
+  intro: {
+    en: "[About intro placeholder] — to be replaced with a real self-introduction.",
+    ko: "[소개 인트로 플레이스홀더] — 실제 자기소개 문장으로 교체 예정입니다.",
+  },
+} satisfies Record<string, Bilingual>;
 
 export const FOOTER = {
   eyebrow: { en: "05 Get in touch", ko: "05 연락하기" },
