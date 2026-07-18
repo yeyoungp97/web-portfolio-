@@ -38,7 +38,7 @@ export default function PlayListContent({ entries }: { entries: PlayEntry[] }) {
             {entries.map((entry) => (
               <div
                 key={entry.id}
-                className="rounded-card border border-border bg-surface-primary p-6"
+                className="rounded-card p-6 transition-colors duration-200 hover:bg-surface-secondary"
               >
                 <h3 className="text-h3 font-semibold font-sans text-content-primary text-balance">
                   {t(entry.title)}
