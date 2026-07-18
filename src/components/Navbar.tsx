@@ -72,7 +72,7 @@ export default function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className={`inline-flex items-center justify-center rounded-full border border-border bg-surface-primary font-semibold text-content-primary transition-all hover:bg-surface-secondary ${
+              className={`inline-flex items-center justify-center rounded-full border border-border bg-surface-primary/60 font-semibold text-content-primary transition-all hover:bg-surface-secondary ${
                 isScrolled ? "duration-150 h-7 px-3 text-xs" : "duration-300 h-9 px-4 text-nav"
               }`}
             >
