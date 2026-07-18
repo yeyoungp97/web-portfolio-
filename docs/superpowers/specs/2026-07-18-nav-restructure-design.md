@@ -83,7 +83,8 @@
 - `src/app/archive/` (기존 `[slug]` 라우트 전체) — `/archive`는 신규 페이지로 재생성
 
 `content.ts` 상수 정리 (사용처 확인 완료):
-- 삭제: `PROJECT_CASE_STUDY` (ProjectCaseStudy 전용, 다른 사용처 없음), `ARCHIVE_TIMELINE` (FeatureTimeline 전용), `PROJECT_DEEP_DIVE`의 `eyebrowPrefix`/`heading`/`visualPlaceholder` (ProjectDeepDive 전용)
+- 삭제: `ARCHIVE_TIMELINE` (FeatureTimeline 전용), `PROJECT_DEEP_DIVE`의 `eyebrowPrefix`/`heading`/`visualPlaceholder` (ProjectDeepDive 전용)
+- 유지: `PROJECT_CASE_STUDY` — `ProjectCaseStudy.tsx`는 삭제되지만 `bannerPlaceholder`/`problemLabel`/`solutionLabel`/`backToProjects` 필드는 `ProjectCard.tsx`와 `ProjectDetailContent.tsx`(둘 다 계속 사용됨)가 참조하므로 상수 자체는 남긴다
 - 유지: `PROJECT_GRID` — `ProjectGrid.tsx`는 삭제되지만 `viewCaseStudy` 필드는 `ProjectCard.tsx`(계속 사용됨, `/projects`·`/category` 등에서 재사용)가 참조하므로 상수 자체는 남긴다
 - 유지 + 이관: `METHOD_COLUMNS` (독립 export, `/about`에서 계속 사용), `TESTIMONIALS`/`TESTIMONIAL_ITEMS` (`/about`으로 이관)
 - 변경 없음: `HERO`, `ALL_PROJECTS`, `FOOTER`, `SOCIAL_LINKS`, `NAV_LINKS`(내용만 개편, §1 참조)
