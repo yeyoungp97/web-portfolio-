@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
 import type { PlayEntry } from "@/lib/play";
+import PlayEntryRow from "@/components/PlayEntryRow";
 
 const COPY = {
   back: { en: "Back to home", ko: "홈으로 돌아가기" },
@@ -34,19 +35,9 @@ export default function PlayListContent({ entries }: { entries: PlayEntry[] }) {
             {t(COPY.empty)}
           </p>
         ) : (
-          <div className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-3">
+          <div className="mt-16">
             {entries.map((entry) => (
-              <div
-                key={entry.id}
-                className="rounded-card p-6 transition-colors duration-200 hover:bg-surface-secondary"
-              >
-                <h3 className="text-h3 font-semibold font-sans text-content-primary text-balance">
-                  {t(entry.title)}
-                </h3>
-                <p className="mt-4 text-body font-regular text-content-secondary text-balance">
-                  {t(entry.description)}
-                </p>
-              </div>
+              <PlayEntryRow key={entry.id} entry={entry} />
             ))}
           </div>
         )}
