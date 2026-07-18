@@ -43,7 +43,7 @@ export default function ProjectListPageContent({
             {t(COPY.empty)}
           </p>
         ) : (
-          <div className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-3">
+          <div className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-2">
             {projects.map((project) => (
               <ProjectCard key={project.id} project={project} />
             ))}
