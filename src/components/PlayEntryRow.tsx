@@ -18,7 +18,7 @@ export default function PlayEntryRow({ entry }: { entry: PlayEntry }) {
               {t(entry.description)}
             </p>
           </div>
-          <p className="mt-8 text-caption font-regular text-content-secondary md:mt-0">
+          <p className="mt-8 text-xs font-regular text-content-secondary md:mt-0">
             {t(entry.date)}
           </p>
         </div>
