@@ -36,9 +36,10 @@ export default function ArchiveListContent({ entries }: { entries: SavedArchiveE
         ) : (
           <div className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-3">
             {entries.map((entry) => (
-              <div
+              <Link
                 key={entry.id}
-                className="rounded-card border border-border bg-surface-primary p-6"
+                href={`/archive/${entry.id}`}
+                className="group rounded-card border border-border bg-surface-primary p-6 transition-[border-color,box-shadow] duration-400 ease-in-out hover:border-content-primary hover:shadow-card-hover"
               >
                 <p className="text-nav font-semibold text-content-secondary uppercase">
                   {entry.type}
@@ -49,7 +50,7 @@ export default function ArchiveListContent({ entries }: { entries: SavedArchiveE
                 <p className="mt-4 text-body font-regular text-content-secondary text-balance">
                   {t(entry.note)}
                 </p>
-              </div>
+              </Link>
             ))}
           </div>
         )}
