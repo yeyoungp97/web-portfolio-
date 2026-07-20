@@ -26,13 +26,13 @@ export const PROJECT_CASE_STUDY = {
   backToProjects: { en: "Back to projects", ko: "프로젝트 목록 보기" },
 } satisfies Record<string, Bilingual>;
 
-export const ARCHIVE_TIMELINE = {
-  eyebrow: { en: "02 Archive", ko: "02 아카이브" },
+export const HISTORY_TIMELINE = {
+  eyebrow: { en: "02 History", ko: "02 히스토리" },
   heading: {
     en: "A year-by-year record of what I've worked on.",
     ko: "연도별로 걸어온 과정을 기록합니다.",
   },
-  visualPlaceholder: { en: "archive visual", ko: "아카이브 비주얼" },
+  visualPlaceholder: { en: "history visual", ko: "히스토리 비주얼" },
 } satisfies Record<string, Bilingual>;
 
 export const TESTIMONIALS = {
@@ -58,7 +58,7 @@ export const PROJECT_GRID = {
     en: "A few projects worth a closer look.",
     ko: "자세히 살펴볼 만한 프로젝트들입니다.",
   },
-  viewCaseStudy: { en: "View case study", ko: "케이스 스터디 보기" },
+  viewCaseStudy: { en: "View case study", ko: "자세히 보기" },
   viewAllProjects: { en: "View all projects", ko: "전체 프로젝트 보기" },
 } satisfies Record<string, Bilingual>;
 
