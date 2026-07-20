@@ -39,17 +39,34 @@ export default function ArchiveListContent({ entries }: { entries: SavedArchiveE
               <Link
                 key={entry.id}
                 href={`/archive/${entry.id}`}
-                className="group rounded-card border border-border bg-surface-primary p-6 transition-[border-color,box-shadow] duration-400 ease-in-out hover:border-[#B9B9B9] hover:shadow-card-hover"
+                className="group overflow-hidden rounded-card border border-border bg-surface-primary transition-[border-color,box-shadow] duration-400 ease-in-out hover:border-[#B9B9B9] hover:shadow-card-hover"
               >
-                <p className="text-nav font-semibold text-content-secondary uppercase">
-                  {entry.type}
-                </p>
-                <h3 className="mt-3 text-h3 font-semibold font-sans text-content-primary text-balance">
-                  {t(entry.title)}
-                </h3>
-                <p className="mt-4 text-body font-regular text-content-secondary text-balance">
-                  {t(entry.note)}
-                </p>
+                {entry.sourceUrl ? (
+                  <div className="p-6">
+                    <p className="text-nav font-semibold text-content-secondary uppercase">
+                      {entry.type}
+                    </p>
+                    <h3 className="mt-3 text-h3 font-semibold font-sans text-content-primary text-balance">
+                      {t(entry.title)}
+                    </h3>
+                    <p className="mt-4 text-body font-regular text-content-secondary text-balance">
+                      {t(entry.note)}
+                    </p>
+                  </div>
+                ) : (
+                  <div>
+                    <div className="aspect-[4/3] bg-surface-secondary">
+                      <img
+                        src={entry.imageUrl}
+                        alt={t(entry.title)}
+                        className="h-full w-full object-cover"
+                      />
+                    </div>
+                    <h3 className="p-6 text-h3 font-semibold font-sans text-content-primary text-balance">
+                      {t(entry.title)}
+                    </h3>
+                  </div>
+                )}
               </Link>
             ))}
           </div>
