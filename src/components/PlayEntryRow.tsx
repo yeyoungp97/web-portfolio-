@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useLanguage } from "@/lib/i18n";
 import type { PlayEntry } from "@/lib/play";
 
@@ -7,7 +8,7 @@ export default function PlayEntryRow({ entry }: { entry: PlayEntry }) {
   const { t } = useLanguage();
 
   return (
-    <div className="border-t border-border">
+    <Link href={`/play/${entry.id}`} className="block border-t border-border">
       <div className="grid grid-cols-1 gap-6 rounded-card px-6 py-10 transition-colors duration-200 hover:bg-surface-secondary md:grid-cols-2 md:gap-10 md:py-16">
         <div className="flex flex-col justify-between">
           <div>
@@ -22,12 +23,14 @@ export default function PlayEntryRow({ entry }: { entry: PlayEntry }) {
             {t(entry.date)}
           </p>
         </div>
-        <div className="flex aspect-[2/1] items-center justify-center rounded-3xl bg-thumbnail p-6 text-center">
-          <span className="text-h2 font-semibold font-sans text-content-primary text-balance">
-            {t(entry.thumbnailLabel)}
-          </span>
+        <div className="aspect-[2/1] overflow-hidden rounded-3xl bg-thumbnail">
+          <img
+            src={entry.thumbnailImageUrl}
+            alt={t(entry.title)}
+            className="h-full w-full object-cover"
+          />
         </div>
       </div>
-    </div>
+    </Link>
   );
 }
