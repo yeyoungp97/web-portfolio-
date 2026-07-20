@@ -5,8 +5,8 @@ import Link from "next/link";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
-import { ARCHIVE_TIMELINE } from "@/lib/content";
-import { ARCHIVE_ENTRIES } from "@/lib/archive";
+import { HISTORY_TIMELINE } from "@/lib/content";
+import { HISTORY_ENTRIES } from "@/lib/history";
 import ArchiveScrollIndicator from "@/components/ArchiveScrollIndicator";
 
 export default function FeatureTimeline() {
@@ -35,8 +35,8 @@ export default function FeatureTimeline() {
 
   useMotionValueEvent(scrollYProgress, "change", (progress) => {
     const index = Math.min(
-      ARCHIVE_ENTRIES.length - 1,
-      Math.floor(progress * ARCHIVE_ENTRIES.length),
+      HISTORY_ENTRIES.length - 1,
+      Math.floor(progress * HISTORY_ENTRIES.length),
     );
     if (index !== previousIndexRef.current) {
       setDirection(index > previousIndexRef.current ? 1 : -1);
@@ -45,7 +45,7 @@ export default function FeatureTimeline() {
     }
   });
 
-  const activeEntry = ARCHIVE_ENTRIES[activeIndex];
+  const activeEntry = HISTORY_ENTRIES[activeIndex];
 
   const entryVariants = {
     enter: (dir: number) => ({ opacity: 0, y: dir > 0 ? 80 : -80, scale: 0.96 }),
@@ -56,13 +56,13 @@ export default function FeatureTimeline() {
   return (
     <section
       ref={sectionRef}
-      id="archive"
+      id="history"
       className="bg-brand-primary text-content-invert-primary"
-      style={{ height: `${ARCHIVE_ENTRIES.length * 100}vh` }}
+      style={{ height: `${HISTORY_ENTRIES.length * 100}vh` }}
     >
       <div className="sticky top-20 h-[calc(100vh-80px)] overflow-hidden">
         <ArchiveScrollIndicator
-          entryCount={ARCHIVE_ENTRIES.length}
+          entryCount={HISTORY_ENTRIES.length}
           activeIndex={activeIndex}
           scrollYProgress={scrollYProgress}
         />
@@ -73,9 +73,9 @@ export default function FeatureTimeline() {
               : "pt-[clamp(20px,calc(-8.7px_+_9.57vh),64px)] md:pt-[clamp(20px,calc(-8.7px_+_9.57vh),64px)]"
           }`}
         >
-          <p className="text-body font-semibold opacity-70">{t(ARCHIVE_TIMELINE.eyebrow)}</p>
+          <p className="text-body font-semibold opacity-70">{t(HISTORY_TIMELINE.eyebrow)}</p>
           <h2 className="mt-3 max-w-xl text-h2 font-semibold font-sans text-balance">
-            {t(ARCHIVE_TIMELINE.heading)}
+            {t(HISTORY_TIMELINE.heading)}
           </h2>
 
           <div className="relative mt-12 min-h-0 flex-1">
@@ -92,12 +92,12 @@ export default function FeatureTimeline() {
               >
                 <div className="mx-auto flex aspect-[5/6] w-[clamp(260px,calc(251px_+_11.7vw),345px)] items-center justify-center overflow-hidden rounded-card border border-white/20 md:mx-0 md:aspect-[3/4] md:h-[clamp(333px,calc(50.43px_+_56.52vh),480px)] md:w-auto">
                   <span className="text-body font-semibold opacity-60">
-                    {activeEntry.year} — {t(ARCHIVE_TIMELINE.visualPlaceholder)}
+                    {activeEntry.year} — {t(HISTORY_TIMELINE.visualPlaceholder)}
                   </span>
                 </div>
 
                 <Link
-                  href={`/archive/${activeEntry.slug}`}
+                  href={`/history/${activeEntry.slug}`}
                   className="group mx-auto block w-[clamp(260px,calc(251px_+_11.7vw),345px)] md:mx-0 md:w-auto md:max-w-none"
                 >
                   <p className="text-body font-semibold opacity-60">{activeEntry.year}</p>
