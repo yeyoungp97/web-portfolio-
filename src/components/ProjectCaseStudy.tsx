@@ -17,12 +17,16 @@ export default function ProjectCaseStudy({ project }: { project: Project }) {
           </span>
         </div>
 
-        <div className="mt-16 grid gap-10 md:grid-cols-3 md:gap-x-8">
+        <h2 className="mt-8 text-md font-semibold font-sans text-content-primary text-balance">
+          {t(project.title)}
+        </h2>
+
+        <div className="mt-10 grid gap-10 md:grid-cols-3 md:gap-x-8">
           <div>
             <p className="text-body font-semibold text-content-secondary">
               {t(PROJECT_CASE_STUDY.problemLabel)}
             </p>
-            <p className="mt-6 text-body font-semibold text-content-primary text-balance">
+            <p className="mt-4 text-body font-semibold text-content-primary text-balance">
               {t(project.problem)}
             </p>
           </div>
@@ -31,7 +35,7 @@ export default function ProjectCaseStudy({ project }: { project: Project }) {
             <p className="text-body font-semibold text-content-secondary">
               {t(PROJECT_CASE_STUDY.solutionLabel)}
             </p>
-            <p className="mt-6 text-body font-semibold text-content-primary text-balance">
+            <p className="mt-4 text-body font-semibold text-content-primary text-balance">
               {t(project.solution)}
             </p>
           </div>
