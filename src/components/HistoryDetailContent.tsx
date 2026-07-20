@@ -31,19 +31,18 @@ export default function HistoryDetailContent({ entry }: { entry: HistoryEntry })
           {t(entry.body)}
         </p>
 
-        <div className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-3">
+        <div className="relative mt-16 max-w-xl space-y-10">
+          <div className="absolute top-2 bottom-2 left-[5px] w-px bg-border" />
           {entry.highlights.map((highlight, index) => (
-            <div
-              key={`${entry.slug}-highlight-${index}`}
-              className="rounded-card border border-border bg-surface-primary p-6"
-            >
+            <div key={`${entry.slug}-highlight-${index}`} className="relative pl-8">
+              <span className="absolute top-1.5 left-0 h-[11px] w-[11px] rounded-full border-2 border-content-primary bg-surface-primary" />
               <p className="text-nav font-semibold text-content-secondary uppercase">
                 {t(highlight.period)}
               </p>
-              <h3 className="mt-3 text-h3 font-semibold font-sans text-content-primary text-balance">
+              <h3 className="mt-2 text-h3 font-semibold font-sans text-content-primary text-balance">
                 {t(highlight.title)}
               </h3>
-              <p className="mt-4 text-body font-regular text-content-secondary text-balance">
+              <p className="mt-2 text-body font-regular text-content-secondary text-balance">
                 {t(highlight.description)}
               </p>
             </div>
