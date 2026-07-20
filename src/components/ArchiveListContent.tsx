@@ -39,7 +39,7 @@ export default function ArchiveListContent({ entries }: { entries: SavedArchiveE
               <Link
                 key={entry.id}
                 href={`/archive/${entry.id}`}
-                className="group rounded-card border border-border bg-surface-primary p-6 transition-[border-color,box-shadow] duration-400 ease-in-out hover:border-content-primary hover:shadow-card-hover"
+                className="group rounded-card border border-border bg-surface-primary p-6 transition-[border-color,box-shadow] duration-400 ease-in-out hover:border-[#B9B9B9] hover:shadow-card-hover"
               >
                 <p className="text-nav font-semibold text-content-secondary uppercase">
                   {entry.type}
