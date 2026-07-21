@@ -33,20 +33,254 @@ export const PROJECTS: Project[] = [
   {
     id: "project-01",
     number: "01",
-    categorySlugs: ["ux-design"],
+    categorySlugs: ["ux-design", "ux-research", "ux-strategy"],
     title: {
-      en: "[Project 01] Project name placeholder",
-      ko: "[Project 01] 프로젝트명 플레이스홀더",
+      en: "Redesigning a Global Digital Product Marketplace Into a Dedicated App",
+      ko: "글로벌 디지털 상품 판매 플랫폼 개선 및 앱 구축",
     },
     problem: {
-      en: "[Project 01] Problem placeholder — to be replaced with the real problem statement.",
-      ko: "[Project 01] Problem 플레이스홀더 — 실제 문제 정의 문장으로 교체 예정입니다.",
+      en: "Once users bought something, they had no reason to come back — revisit share was stuck at 10%.",
+      ko: "상품을 사고 나면 재방문 동기가 사라져, 재방문 비중이 10%에서 정체되고 있었습니다.",
     },
     solution: {
-      en: "[Project 01] Solution placeholder — to be replaced with the real solution statement.",
-      ko: "[Project 01] Solution 플레이스홀더 — 실제 해결 방식 문장으로 교체 예정입니다.",
+      en: "Centered the experience on a library that keeps the writing flow unbroken, connecting discovery, purchase, and use into one creation lifecycle.",
+      ko: "필기 흐름을 잇는 보관함을 축으로, 탐색·구매·사용을 하나의 창작 라이프사이클로 연결했습니다.",
     },
-  },
+    caseStudy: {
+      sections: [
+        {
+          type: "hero",
+          badge: { en: "GOAL · Increase service revisit rate", ko: "GOAL · 서비스 재방문율 향상" },
+          lead: {
+            en: "A project that analyzed web service usage behavior to propose features that resolve user pain points, improved the UX, and built it into a dedicated app.",
+            ko: "웹 서비스의 사용 행태 분석을 기반으로 사용자의 불편함을 해소하는 기능을 제안하고 UX를 개선하여 전용 앱으로 구축한 프로젝트입니다.",
+          },
+          meta: [
+            {
+              label: { en: "Period", ko: "기간" },
+              value: { en: "Aug 2023 – Feb 2024 (7 months)", ko: "2023.08 – 2024.02 (7개월)" },
+            },
+            {
+              label: { en: "Team", ko: "멤버" },
+              value: { en: "2 UX designers (PL)", ko: "2 UX 디자이너 (PL)" },
+            },
+            {
+              label: { en: "Outcome", ko: "결과" },
+              value: { en: "App launched", ko: "앱 구축" },
+            },
+            {
+              label: { en: "Role", ko: "역할" },
+              value: {
+                en: "In-house & competitor analysis 60% · User IDI design & facilitation 70% · Prototype UT design & facilitation 60% · Design concept & screen production 50% · Expert IDI design & facilitation 60%",
+                ko: "자사 및 타사 서비스 분석 60% · User IDI 설계 및 진행 70% · 프로토타입 UT 설계 및 진행 60% · 디자인 컨셉 및 화면 제작 50% · 전문가 IDI 설계 및 진행 60%",
+              },
+            },
+          ],
+          linkLabel: { en: "Link", ko: "링크" },
+          linkUrl: "https://shorturl.at/LnqHA",
+          processSteps: [
+            { en: "Service Analysis", ko: "Service Analysis" },
+            { en: "User Interview", ko: "User Interview" },
+            { en: "Insight", ko: "Insight" },
+            { en: "Design", ko: "Design" },
+            { en: "Usability Test", ko: "Usability Test" },
+            { en: "Expert Validation", ko: "Expert Validation" },
+            { en: "App Outcome", ko: "App Outcome" },
+          ],
+          loopBetween: [3, 4],
+          heroImageCaption: { en: "App screenshot hero image", ko: "앱 스크린샷 히어로 이미지" },
+        },
+        {
+          type: "infoCards",
+          eyebrow: { en: "1. Service Introduction", ko: "1. 프로젝트 서비스 소개" },
+          heading: {
+            en: "Selling products used on digital devices",
+            ko: "디지털 기기에서 사용하는 상품 판매",
+          },
+          cards: [
+            {
+              eyebrow: { en: "Service", ko: "서비스" },
+              title: { en: "What is Webudding?", ko: "위버딩은 어떤 서비스인가요?" },
+              body: [
+                {
+                  en: "The largest platform in Asia selling digital stationery for use on digital devices. It's a C2C service where creators sell their products directly to users.",
+                  ko: "디지털 기기에서 활용되는 디지털 문구류를 판매하는 아시아 최대 규모의 글로벌 플랫폼입니다. 작가가 제작한 상품을 사용자에게 판매하는 C2C 서비스입니다.",
+                },
+                {
+                  en: "It was already running as a web service, but needed a dedicated app to support further growth and expand the user experience.",
+                  ko: "웹 서비스를 운영하고 있었으나, 서비스 성장과 사용자 경험 확장을 위해 전용 앱 구축이 필요한 상황이었습니다.",
+                },
+              ],
+              imageCaption: { en: "AS-IS PC web screenshot", ko: "AS-IS PC 웹 화면 스크린샷" },
+            },
+            {
+              eyebrow: { en: "Product", ko: "상품" },
+              title: {
+                en: "What are the digital products?",
+                ko: "디지털 상품이 무엇인가요?",
+              },
+              body: [
+                {
+                  en: "Digital stationery content usable in note-taking apps like GoodNotes and Notability.",
+                  ko: "Goodnotes, Notability 등 디지털 필기 앱에서 활용할 수 있는 디지털 문구 콘텐츠입니다.",
+                },
+                {
+                  en: "It offers stickers, templates, fonts, brushes, and more — recreating the paper experience in a digital environment.",
+                  ko: "스티커, 템플릿, 폰트, 브러시 등 다양한 상품을 제공하며, 종이를 사용하는 경험을 디지털 환경에서 구현합니다.",
+                },
+              ],
+              imageCaption: { en: "Product example grid", ko: "상품 예시 그리드" },
+              imageGrid: true,
+            },
+            {
+              eyebrow: { en: "User", ko: "사용자" },
+              title: { en: "Who buys them?", ko: "누가 구매하나요?" },
+              body: [
+                {
+                  en: "The core audience is women in their 20s–40s who enjoy digital diary decorating culture.",
+                  ko: "다이어리 꾸미기(다꾸) 문화를 즐기는 20–40대 여성이 주요 사용자층입니다.",
+                },
+                {
+                  en: "They manage schedules, diaries, and note-taking on tablets, and actively invest time and money in this hobby.",
+                  ko: "일정 관리, 다이어리, 필기를 태블릿으로 관리하며, 취미 활동에 시간과 비용을 적극적으로 투자하는 특성을 보입니다.",
+                },
+              ],
+              imageCaption: {
+                en: "Photo of a user writing on a tablet",
+                ko: "태블릿으로 필기하는 사용자 사진",
+              },
+            },
+          ],
+        },
+        {
+          type: "problemDiscovery",
+          eyebrow: { en: "2. Problem Discovery", ko: "2. 문제 발견" },
+          heading: {
+            en: "The current structure loses users' motivation to return once they've bought something",
+            ko: "상품을 사고 나면, 재방문 동기가 사라지는 현재 구조",
+          },
+          lead: {
+            en: "Because users only engage with the service when purchasing, there's little reason to keep coming back — and revisit rates are dropping.",
+            ko: "사용자가 물건을 살 때만 서비스를 이용하다 보니, 서비스에 계속 머물러야 하는 이유가 부족해 재방문율이 떨어지고 있습니다.",
+          },
+          bigQuote: {
+            en: "To raise the purchase rate, we can't just be a place people buy once and leave — we need to become a sustainable platform people habitually return to every time they write.",
+            ko: "구매율 상승을 위해 한 번 사면 끝나는 곳이 아닌, 필기 때마다 습관적으로 찾는 지속 가능 플랫폼이 되어야 합니다",
+          },
+          hypotheses: [
+            {
+              tag: { en: "Problem hypothesis 1", ko: "문제 가설 1" },
+              title: { en: "Once you buy, you're done!", ko: "상품 구매하면 끝!" },
+              body: {
+                en: "The flow from browsing to purchase converts quickly, but right after buying, users lose any reason to come back. Revisit share stayed flat at 10% over three months.",
+                ko: "사용 흐름상 탐색에서 구매까지의 전환은 빠르나, 구매 직후 다시 접속할 명분이 사라지는 현상을 발견했습니다. 3개월간 재방문 비중이 10%에서 정체되었습니다.",
+              },
+              source: {
+                en: "Hypothesis based on service data, Apr–Jun 2023",
+                ko: "2023년 4–6월 서비스 데이터 기반 가설",
+              },
+              quote: {
+                en: '"Returning customers convert at 60% vs. 3% for new customers — driving repeat purchases is more cost-effective."',
+                ko: '"기존 고객의 구매 전환율은 60%, 신규 고객은 3%로 단골의 구매를 유도하는 것이 비용적으로 이득이에요."',
+              },
+            },
+            {
+              tag: { en: "Problem hypothesis 2", ko: "문제 가설 2" },
+              title: {
+                en: "3 weeks on average before writing a review",
+                ko: "후기 작성까지 평균 3주",
+              },
+              body: {
+                en: "The 21-day average gap between purchase and review is long enough for the service to be forgotten — users only write reviews when explicitly prompted to remember.",
+                ko: "구매 이후 후기 작성까지의 평균 기간인 21일은 서비스가 잊혀지는 시간으로, 후기 작성을 유도해야만 기억하고 작성하는 상황입니다.",
+              },
+              source: {
+                en: "Hypothesis based on service data, Apr–Jun 2023",
+                ko: "2023년 4–6월 서비스 데이터 기반 가설",
+              },
+              quote: {
+                en: '"For a digital product with no shipping involved, 3 weeks is way too long!"',
+                ko: '"이커머스 중 배송이 없는 디지털 상품의 특성상, 3주는 너무 길어요!"',
+              },
+            },
+            {
+              tag: { en: "Problem hypothesis 3", ko: "문제 가설 3" },
+              title: {
+                en: "The hassle of switching between web and app",
+                ko: "웹과 앱을 오가는 불편함",
+              },
+              body: {
+                en: "87% of users buy on mobile web but have to unzip files on PC — forcing them to shuttle between multiple devices.",
+                ko: "사용자 87%는 모바일 웹에서 상품을 구매하고 PC에서 압축을 푸는 번거로운 과정을 겪고 있어, 여러 기기를 억지로 오가는 상황입니다.",
+              },
+              source: {
+                en: "Hypothesis based on service data, Apr–Jun 2023: purchase-device and download-device data",
+                ko: "2023년 4–6월 서비스 데이터 기반 가설: 구매 기기, 다운 기기 데이터",
+              },
+              quote: {
+                en: "\"The As-Is service doesn't support unzipping products at all.\"",
+                ko: '"As-Is 서비스에서는 상품 압축 해제가 불가해요."',
+              },
+            },
+          ],
+        },
+        {
+          type: "cycle",
+          variant: "light",
+          eyebrow: { en: "3. Direction Setting", ko: "3. 방향성 설정" },
+          heading: {
+            en: "Restructure around a creation-support lifecycle to become a habitually-visited service",
+            ko: "창작 보조 라이프사이클 구조로 개편해서 습관적으로 찾는 서비스가 되자",
+          },
+          lead: {
+            en: "We expand the current purchase-focused business model into a 'creation lifecycle' that supports users across the full creative process — purchase, discovery, management, and use.",
+            ko: "구매 단계에 집중한 현재의 비즈니스 모델을, 사용자가 전제 창작 과정(구매–탐색–관리–사용)에서 필요로 하는 UX를 제공하는 '창작 라이프사이클'로 확장합니다.",
+          },
+          steps: [
+            {
+              badge: { en: "Fast product discovery →", ko: "빠른 상품 탐색 →" },
+              title: { en: "Strengthen personalization", ko: "개인 맞춤 기능 강화" },
+              body: {
+                en: "Strengthen product-discovery features tailored to individual taste",
+                ko: "개인 취향에 맞춘 상품 탐색 기능 강화",
+              },
+            },
+            {
+              badge: { en: "Purchase confidence →", ko: "상품 구매 확신 →" },
+              title: { en: "Provide community features", ko: "커뮤니티 기능 제공" },
+              body: {
+                en: "New features for communicating with creator-sellers and sharing info between users",
+                ko: "판매자인 작가와의 소통, 사용자 간 정보 공유 신규 기능",
+              },
+            },
+            {
+              badge: { en: "In-use recommendations →", ko: "사용 중 추천 →" },
+              title: { en: "Provide utility features", ko: "유틸리티 기능 제공" },
+              body: {
+                en: "New management features such as unzipping products after purchase",
+                ko: "구매 후 상품 압축 해제 등의 관리 기능 신규 제공",
+              },
+            },
+          ],
+          impactCards: [
+            {
+              eyebrow: { en: "Business impact", ko: "비즈니스 임팩트" },
+              title: { en: "Increased repurchase rate", ko: "재구매율 증가" },
+              body: {
+                en: "Raising product-use convenience builds a retention loop and drives repurchases from returning users, who already have a lower psychological barrier to buying.",
+                ko: "상품 사용 편의성을 높여 리텐션 루프를 형성하고, 구매 심리적 허들이 낮은 재방문자의 재구매를 유도합니다.",
+              },
+            },
+            {
+              eyebrow: { en: "UX impact", ko: "사용자 경험 임팩트" },
+              title: { en: "Seamless experience", ko: "심리스 경험" },
+              body: {
+                en: "Provides an uninterrupted experience from discovery to use, so everything can be handled within a single app.",
+                ko: "탐색부터 사용까지 끊김 없는 사용성을 제공하여, 하나의 앱에서 모든 기능을 해결하는 편리성을 제공합니다.",
+              },
+            },
+          ],
+        },
   {
     id: "project-02",
     number: "02",
