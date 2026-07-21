@@ -30,7 +30,7 @@ export default function ProblemDiscoverySection({
               {t(hypothesis.title)}
             </h3>
             <p className="mt-2 text-xs text-content-secondary">{t(hypothesis.body)}</p>
-            <p className="mt-2 text-[10px] text-content-secondary/50">{t(hypothesis.source)}</p>
+            <p className="mt-2 text-[10px] text-content-secondary">{t(hypothesis.source)}</p>
             <p className="mt-3 rounded-lg bg-surface-primary p-3 text-xs text-content-primary">
               {t(hypothesis.quote)}
             </p>
