@@ -22,14 +22,14 @@ export default function UtResultsSection({ section }: { section: CaseStudyUtResu
         {section.journeys.map((journey, index) => (
           <div
             key={index}
-            className="grid grid-cols-[1fr_130px] items-center gap-6 rounded-card bg-surface-secondary p-6"
+            className="grid grid-cols-1 items-center gap-6 rounded-card bg-surface-secondary p-6 md:grid-cols-[1fr_130px]"
           >
             <div>
               <p className="text-xs font-bold text-brand-primary">{t(journey.category)}</p>
               <h3 className="mt-1.5 text-h3 font-semibold text-content-primary">
                 {t(journey.title)}
               </h3>
-              <p className="mt-1 text-xs text-content-secondary/70">{t(journey.hypothesis)}</p>
+              <p className="mt-1 text-xs text-content-secondary">{t(journey.hypothesis)}</p>
               <p className="mt-2 rounded-md bg-surface-primary p-2 text-xs text-content-primary">
                 {t(journey.quote)}
               </p>
