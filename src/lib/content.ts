@@ -75,6 +75,10 @@ export const PROJECT_DEEP_DIVE = {
   visualPlaceholder: { en: "detail visual", ko: "디테일 비주얼" },
 } satisfies Record<string, Bilingual>;
 
+export const CASE_STUDY_LABELS = {
+  method: { en: "Method", ko: "진행 방식" },
+} satisfies Record<string, Bilingual>;
+
 export const METHOD_COLUMNS: Bilingual[][] = [
   [
     { en: "User interviews", ko: "사용자 인터뷰" },
