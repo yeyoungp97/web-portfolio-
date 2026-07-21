@@ -41,5 +41,9 @@ export default function CaseStudySectionRenderer({
       return <ResultsSummarySection section={section} />;
     case "retrospective":
       return <RetrospectiveSection section={section} />;
+    default: {
+      const _exhaustive: never = section;
+      return _exhaustive;
+    }
   }
 }
