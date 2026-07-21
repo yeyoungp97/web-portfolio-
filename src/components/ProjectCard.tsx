@@ -4,11 +4,13 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
 import { PROJECT_CASE_STUDY, PROJECT_GRID } from "@/lib/content";
-import { getCategoryBySlug, type Project } from "@/lib/projects";
+import { CATEGORIES, type Project } from "@/lib/projects";
 
 export default function ProjectCard({ project }: { project: Project }) {
   const { t } = useLanguage();
-  const category = getCategoryBySlug(project.categorySlug);
+  const categories = CATEGORIES.filter((category) =>
+    project.categorySlugs.includes(category.slug),
+  );
 
   return (
     <Link
@@ -24,9 +26,9 @@ export default function ProjectCard({ project }: { project: Project }) {
       </div>
 
       <div className="p-6">
-        {category && (
+        {categories.length > 0 && (
           <p className="text-nav font-semibold text-content-secondary">
-            {t(category.label)}
+            {categories.map((category) => t(category.label)).join(" · ")}
           </p>
         )}
         <h3 className="mt-4 text-h3 font-semibold font-sans text-content-primary text-balance">

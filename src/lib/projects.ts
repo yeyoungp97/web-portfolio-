@@ -1,4 +1,5 @@
 import type { Bilingual } from "@/lib/i18n";
+import type { CaseStudyContent } from "@/lib/caseStudy";
 
 export type Category = {
   slug: string;
@@ -16,10 +17,11 @@ export const CATEGORIES: Category[] = [
 export type Project = {
   id: string;
   number: string;
-  categorySlug: string;
+  categorySlugs: string[];
   title: Bilingual;
   problem: Bilingual;
   solution: Bilingual;
+  caseStudy?: CaseStudyContent;
 };
 
 /**
@@ -31,7 +33,7 @@ export const PROJECTS: Project[] = [
   {
     id: "project-01",
     number: "01",
-    categorySlug: "ux-design",
+    categorySlugs: ["ux-design"],
     title: {
       en: "[Project 01] Project name placeholder",
       ko: "[Project 01] 프로젝트명 플레이스홀더",
@@ -48,7 +50,7 @@ export const PROJECTS: Project[] = [
   {
     id: "project-02",
     number: "02",
-    categorySlug: "ux-research",
+    categorySlugs: ["ux-research"],
     title: {
       en: "[Project 02] Project name placeholder",
       ko: "[Project 02] 프로젝트명 플레이스홀더",
@@ -65,7 +67,7 @@ export const PROJECTS: Project[] = [
   {
     id: "project-03",
     number: "03",
-    categorySlug: "ux-strategy",
+    categorySlugs: ["ux-strategy"],
     title: {
       en: "[Project 03] Project name placeholder",
       ko: "[Project 03] 프로젝트명 플레이스홀더",
@@ -82,11 +84,11 @@ export const PROJECTS: Project[] = [
 ];
 
 export function getCategoryCount(slug: string): number {
-  return PROJECTS.filter((project) => project.categorySlug === slug).length;
+  return PROJECTS.filter((project) => project.categorySlugs.includes(slug)).length;
 }
 
 export function getProjectsByCategory(slug: string): Project[] {
-  return PROJECTS.filter((project) => project.categorySlug === slug);
+  return PROJECTS.filter((project) => project.categorySlugs.includes(slug));
 }
 
 export function getCategoryBySlug(slug: string): Category | undefined {
