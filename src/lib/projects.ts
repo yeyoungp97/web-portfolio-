@@ -281,6 +281,127 @@ export const PROJECTS: Project[] = [
             },
           ],
         },
+        {
+          type: "userInterview",
+          eyebrow: { en: "4. User Interviews", ko: "4. 사용자 인터뷰" },
+          heading: {
+            en: "We need to reflect how users carry offline habits into the online experience",
+            ko: "오프라인 습관을 온라인으로 가져오는 사용자의 행태를 반영해야 한다",
+          },
+          lead: {
+            en: "To translate user pain points into a concrete app direction, we ran 14 user IDIs plus 2 seller interviews, and captured where users' unconscious habits clash with the digital environment.",
+            ko: "사용자 페인포인트 기반으로 앱 구축 방향성을 구체화하기 위해 사용자 IDI 14건 + 판매자 2건을 진행했으며, 사용자의 무의식적 습관이 디지털 환경과 충돌하는 지점을 포착했습니다.",
+          },
+          methodSummary: {
+            en: "14 users from beginner to advanced (screened by usage duration, purchase count, visit frequency, age, and services used) + 2 sellers (added to see both the user and supplier sides)",
+            ko: "초보~고급 14명(이용 기간·구매 횟수·접속 횟수·연령·사용 서비스 기준) + 판매자 2명(사용자·공급자 양면을 보기 위해 추가 진행)",
+          },
+          methodSteps: [
+            {
+              title: { en: "Intro · 15min", ko: "유입 15min" },
+              body: { en: "Why they use us, brand strengths/weaknesses", ko: "자사 사용 이유, 브랜드 장단점 파악" },
+            },
+            {
+              title: { en: "Walkthrough · 60min", ko: "시연 60min" },
+              body: {
+                en: "Observe actual use, capture behavior and mental models",
+                ko: "실제 사용 모습 관찰, 사용 행태·멘탈모델 파악",
+              },
+            },
+            {
+              title: { en: "Satisfaction · 15min", ko: "만족도 15min" },
+              body: { en: "Overall service evaluation, pain points", ko: "서비스 전반적 평가, 불만족 사항" },
+            },
+          ],
+          findings: [
+            {
+              label: { en: "Mental model", ko: "멘탈모델" },
+              title: {
+                en: "They use it like a sticker book next to a diary",
+                ko: "일기장 옆 스티커북처럼 사용해요",
+              },
+              body: {
+                en: "Because emotion and a sense of accomplishment drive this hobby, understanding the mental model mattered. \"Just to use one sticker, I'm switching between apps 3–4 times with one hand.\" — Female, 36",
+                ko: "취미는 감정과 성취가 원동력이 되기에 멘탈모델 파악이 중요했습니다. \"스티커 하나 쓰려고 한 손으로 여러 앱을 3–4번 왔다 갔다 해요.\" — 여성, 36세",
+              },
+            },
+            {
+              label: { en: "Pain point", ko: "페인포인트" },
+              title: {
+                en: "A hobby that turned into file-management labor",
+                ko: "파일 관리 노동이 된 취미 활동",
+              },
+              body: {
+                en: "\"Unzipping, sorting into folders, cropping after buying — it's such a hassle.\" — Female, 24",
+                ko: "\"상품 구매 후 압축 해제, 폴더 분류, 자르기 등 귀찮아요.\" — 여성, 24세",
+              },
+            },
+            {
+              label: { en: "Strategy shift", ko: "전략 수정" },
+              title: {
+                en: "Building my own sticker book matters more than community",
+                ko: "커뮤니티보다, 나만의 스티커북 구축이 중요",
+              },
+              body: {
+                en: "\"I'd rather request or ask about products for my own taste than socialize.\" (mentioned by 12 of 14) — this finding shifted our strategy from community-first to personalization-first.",
+                ko: "\"소통보다는 나의 취향을 위한 제작 요청이나 문의를 원해요.\" (12/14 언급) — 이 발견으로 커뮤니티 강조에서 개인 중심 전략으로 방향을 수정했습니다.",
+              },
+              pivot: true,
+            },
+          ],
+        },
+        {
+          type: "darkTransition",
+          eyebrow: { en: "5. Solution Definition", ko: "5. 해결방안 구체화" },
+          heading: {
+            en: "From the voice \"I switch apps 3–4 times just to use one sticker\" — building around a library that keeps the writing flow unbroken",
+            ko: "\"스티커 하나 쓰려고 3–4번 앱을 오가요\" 보이스에서, 필기 흐름을 잇는 보관함을 축으로 제공",
+          },
+          lead: {
+            en: "Beyond focusing purely on sales, we designed the creation-lifecycle service to center on the use–management stage, where users actually spend the most time.",
+            ko: "판매에만 집중하는 것을 넘어, 사용자들이 가장 많은 시간을 보내는 사용–관리 단계로부터 집중하는 비즈니스 모델의 형태로 창작 라이프사이클 서비스를 설계했습니다.",
+          },
+          insights: [
+            {
+              en: "We need to support users' purchasing behavior across the many different platforms they buy from based on taste.",
+              ko: "취향에 따라 다양한 플랫폼에서 구매하는 사용자의 구매 행태를 보조해야 합니다.",
+            },
+            {
+              en: "We need to account for the tablet's physical characteristics based on how it's actually used.",
+              ko: "태블릿 기기의 물리적 특징을 사용 행태에 따라 고려해야 합니다.",
+            },
+            {
+              en: "We need to be part of the enjoyable moment during the average 70-minute writing session.",
+              ko: "평균 70분 동안 필기하는 즐거운 순간에 우리 서비스도 동참해야 합니다.",
+            },
+          ],
+          cycleSteps: [
+            {
+              badge: { en: "Manage", ko: "관리" },
+              title: { en: "Manage products in one place", ko: "상품 관리는 한 곳에서" },
+              body: {
+                en: "Provide management/editing features that cover even third-party products, acting as a hub",
+                ko: "타사 제품까지 아우르는 관리·편집 기능을 제공하여 허브로서의 역할을 수행",
+              },
+            },
+            {
+              badge: { en: "Use", ko: "사용" },
+              title: { en: "Optimize the physical setup", ko: "물리적 환경 최적화" },
+              body: {
+                en: "Maximize convenience by letting it sit side-by-side with the writing app for drag-and-drop use",
+                ko: "필기앱과 나란히 두고 Drag&Drop으로 사용하게 하여 사용 편의성 극대화",
+              },
+            },
+            {
+              badge: { en: "Buy", ko: "구매" },
+              title: { en: "Buy products while writing", ko: "필기하다가 상품 구매" },
+              body: {
+                en: "Recommend related products based on usage data, strengthening both revisit motivation and revenue",
+                ko: "사용 데이터 기반 관련 상품을 맞춤으로 추천하여 재방문 명분 및 매출 강화",
+              },
+            },
+          ],
+        },
   {
     id: "project-02",
     number: "02",
