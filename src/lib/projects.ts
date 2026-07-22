@@ -702,6 +702,75 @@ export const PROJECTS: Project[] = [
             ko: "* 한계: 결과 지표는 UX 개선, 신규 기능, 알림, 마케팅 변수의 영향을 받음",
           },
         },
+        {
+          type: "retrospective",
+          eyebrow: { en: "8. Retrospective", ko: "8. 결과 회고" },
+          heading: { en: "What did the experts think?", ko: "전문가의 평가는 어떤가?" },
+          cards: [
+            {
+              who: {
+                en: "Expert panel review (3 groups of digital product platform UX experts, 5 people)",
+                ko: "전문가 3그룹 리뷰 (디지털 상품 판매 플랫폼 UX 전문가 3그룹, 5명)",
+              },
+              headline: {
+                en: "Strategic caution about the business model's sustainability",
+                ko: "비즈니스 모델의 지속성에 대한 전략적 주의",
+              },
+              blocks: [
+                {
+                  label: { en: "Key feedback", ko: "핵심 피드백" },
+                  text: {
+                    en: "Convenience was achieved, but caution is needed around the 'buy elsewhere, manage here' pattern that unified third-party management could enable",
+                    ko: "편의성은 확보했으나, 타사 제품 통합 관리 기능으로 인해 발생할 수 있는 '타사 구매 + 자사 관리'에 대한 주의 필요",
+                  },
+                },
+                {
+                  label: { en: "Response strategy", ko: "대응 전략" },
+                  text: {
+                    en: "Strengthen in-house product management convenience and content tie-ins to sharpen the retention/revenue strategy (linking downloads right after in-house purchases, surfacing not-yet-downloaded works in the library, prompting related new-product purchases from the library)",
+                    ko: "자사 제품 관리 편의성과 자사 콘텐츠 연계 기능을 강화하여 서비스 리텐션 및 매출 확보 전략 고도화 (구매 직후 자사 작품 다운로드 연계, 보관함 내 미다운로드 작품 안내, 보관함 내 관련 신상품 구매 유도)",
+                  },
+                },
+              ],
+              imageCaptions: [
+                {
+                  en: "\"Downloaded to your library\" notice UI",
+                  ko: "\"보관함에 작품을 다운로드했어요\" 안내 UI",
+                },
+                {
+                  en: "\"Stickers from a creator you use often\" recommendation toast UI",
+                  ko: "\"자주 쓰는 작가님의 스티커도 있어요\" 추천 토스트 UI",
+                },
+              ],
+            },
+            {
+              who: { en: "Personal review", ko: "개인적 리뷰" },
+              headline: {
+                en: "Regret at not accounting for the many variables that affect the metrics",
+                ko: "지표에 영향을 주는 다양한 변수를 파악하지 못한 아쉬움",
+              },
+              blocks: [
+                {
+                  label: { en: "What I learned", ko: "배운 점" },
+                  text: {
+                    en: "To prove causality between the solution and the outcome, I learned I need to control for or isolate other variables affecting revisit rate up front. With marketing, notifications, and other factors all in play, it's hard to claim the UX improvement alone was responsible.",
+                    ko: "솔루션과 성과의 인과관계를 증명하려면, 재방문율에 영향을 주는 다른 변수들을 사전에 통제하거나 분리해야 함을 배웠습니다. 마케팅과 알림 등 다양한 요인들이 개입해 UX 개선의 단독 기여도를 주장하기 어렵습니다.",
+                  },
+                },
+                {
+                  label: { en: "Principle for next time", ko: "다음 프로젝트 원칙" },
+                  text: {
+                    en: "Right after launch, I'll split new-feature users and non-users into cohorts to compare revisit rates. I'll make it a principle to design the measurement plan alongside the solution itself.",
+                    ko: "출시 직후 신규 기능 사용자와 미사용자를 코호트로 분리하여 재방문율을 비교할 것입니다. 솔루션 설계와 성과 측정 방식을 함께 기획하는 것을 원칙으로 삼겠습니다.",
+                  },
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+  },
   {
     id: "project-02",
     number: "02",
