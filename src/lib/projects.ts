@@ -498,6 +498,210 @@ export const PROJECTS: Project[] = [
             },
           ],
         },
+        {
+          type: "utResults",
+          eyebrow: { en: "6. Validation", ko: "6. 결과 검증" },
+          heading: {
+            en: "Running usability testing to validate the improved UX and revisit rate",
+            ko: "개선한 UX와 재방문율을 검증하는 UT 진행",
+          },
+          lead: {
+            en: "Goal: validate the new features' usefulness and reduced revisit friction · Method: task-based think-aloud observation + 1:1 interviews with 6 people · Participants: 6 existing Webudding users",
+            ko: "목적: 신규 기능 유용성 및 재방문 장벽 감소 검증 · 방식: 테스크 기반 Think Aloud 관찰 + 1:1 인터뷰 6명 · 대상: 기존 Webudding 사용자 6명",
+          },
+          journeys: [
+            {
+              category: { en: "Discovery journey", ko: "탐색 여정" },
+              title: {
+                en: "Does home-screen recommendation reduce discovery fatigue?",
+                ko: "홈 추천이 탐색 피로도를 줄이는가?",
+              },
+              hypothesis: {
+                en: "Hypothesis: lower discovery fatigue will lower the barrier to revisiting.",
+                ko: "가설: 낮은 탐색 피로도는 재방문 장벽을 낮출 것이다.",
+              },
+              quote: {
+                en: "\"The home screen is all recommendations. I can see them right away, so it's easy to find things.\"",
+                ko: "\"홈은 추천이네요. 홈에서 바로 볼 수 있어서 찾기가 쉬워요.\"",
+              },
+              checks: [
+                {
+                  en: "3 fewer clicks → validates a simplified discovery flow",
+                  ko: "클릭 3회 감소 → 탐색 단계 간소화 검증",
+                },
+                {
+                  en: "Revisit intent scored 4.5/5 → validates reduced fatigue and revisit intent",
+                  ko: "재방문 의향 4.5/5점 → 피로도 감소와 재방문 의향 검증",
+                },
+              ],
+              chart: {
+                type: "bar",
+                fromLabel: { en: "AS-IS", ko: "AS-IS" },
+                fromValue: { en: "5 clicks", ko: "5회" },
+                toValue: { en: "2 clicks", ko: "2회" },
+                fromHeight: 70,
+                toHeight: 26,
+              },
+            },
+            {
+              category: { en: "Purchase journey", ko: "구매 여정" },
+              title: {
+                en: "Can users naturally buy products while writing?",
+                ko: "필기 중 자연스럽게 상품을 구매할 수 있는가?",
+              },
+              hypothesis: {
+                en: "Hypothesis: in-library recommendations let users buy while staying in their writing flow.",
+                ko: "가설: 보관함 내 추천으로, 필기 흐름을 유지하며 구매할 것이다.",
+              },
+              quote: {
+                en: "\"I normally buy stickers I need while writing, so buying mid-writing feels natural.\"",
+                ko: "\"원래 필기하다가 필요한 스티커 구매해서, 필기 중 구매 편해요.\"",
+              },
+              checks: [
+                {
+                  en: "Returns to the library after checkout → preserves writing context",
+                  ko: "결제 후 보관함으로 돌아오는 흐름 → 필기 맥락 유지",
+                },
+                {
+                  en: "No stress from extra clicks or visiting the service to buy",
+                  ko: "구매를 위한 클릭 및 서비스 방문 스트레스 없음",
+                },
+              ],
+              chart: {
+                type: "ring",
+                percent: 83,
+                value: { en: "5/6 users", ko: "5/6명" },
+                label: { en: "Completed without dropout", ko: "무이탈 완주" },
+              },
+            },
+            {
+              category: { en: "Usage journey", ko: "사용 여정" },
+              title: {
+                en: "Do users keep it open side-by-side with their writing app?",
+                ko: "필기 앱과 나란히 띄워두고 사용하는가?",
+              },
+              hypothesis: {
+                en: "Hypothesis: users will form the intent to open it alongside every writing session.",
+                ko: "가설: 필기할 때마다 함께 켜는 의향이 형성될 것이다.",
+              },
+              quote: {
+                en: "\"I don't have to switch apps to copy-paste anymore — it's instant.\"",
+                ko: "\"앱들을 이동하면서 복붙을 할 필요가 없어서, 순식간이네요.\"",
+              },
+              checks: [
+                {
+                  en: "Shortened from 2 copy-paste steps to a single step",
+                  ko: "기존 복붙 2단계 대비, 사용 과정 1단계로 단축",
+                },
+                {
+                  en: "Positive response to unified third-party management → no need to leave the app",
+                  ko: "타사 상품 통합 관리 긍정적 → 앱 이탈 불필요",
+                },
+              ],
+              chart: {
+                type: "ring",
+                percent: 90,
+                value: { en: "4.5/5", ko: "4.5/5" },
+                label: { en: "Positive on reuse", ko: "재사용 긍정" },
+              },
+            },
+          ],
+        },
+        {
+          type: "resultsSummary",
+          eyebrow: { en: "7. Outcomes", ko: "7. 결과 성과" },
+          heading: {
+            en: "How did the service perform after launch, having had 5 of 6 UT participants complete without dropping out?",
+            ko: "UT에서 5/6명이 이탈 없이 완주한 서비스의 출시 이후 반응은 어땠는가?",
+          },
+          cards: [
+            {
+              chart: {
+                type: "bar",
+                fromLabel: { en: "AS-IS", ko: "AS-IS" },
+                fromValue: { en: "21 days", ko: "21일" },
+                toValue: { en: "3 days", ko: "3일" },
+                fromHeight: 70,
+                toHeight: 12,
+              },
+              headline: {
+                en: "Average time to write a review shortened to 3 days",
+                ko: "후기 작성까지 걸리는 평균 기간 3일로 단축",
+              },
+              blocks: [
+                {
+                  label: { en: "Result", ko: "결과" },
+                  text: {
+                    en: "Among users who write reviews, the average time to do so dropped from 21 days to 3",
+                    ko: "후기를 작성하는 사용자들의 후기 작성까지 걸리는 평균 시간이 21일에서 3일로 단축",
+                  },
+                },
+                {
+                  label: { en: "Takeaway", ko: "기대사항" },
+                  text: {
+                    en: "A shorter gap between using a product and reviewing it suggests the barrier to actually using the product has come down",
+                    ko: "상품을 사용하고 후기를 작성하기까지의 기간이 짧아졌다는 것은 상품을 사용할 때의 장벽이 허물어졌음을 의미",
+                  },
+                },
+              ],
+            },
+            {
+              chart: {
+                type: "bar",
+                fromLabel: { en: "AS-IS", ko: "AS-IS" },
+                fromValue: { en: "10%", ko: "10%" },
+                toValue: { en: "27%", ko: "27%" },
+                fromHeight: 26,
+                toHeight: 70,
+              },
+              headline: {
+                en: "Revisit rate rose about 2.7x three months after launch",
+                ko: "구축 3개월 이후 재방문 비율 약 2.7배 상승",
+              },
+              blocks: [
+                {
+                  label: { en: "Result", ko: "결과" },
+                  text: {
+                    en: "Revisit rate versus new visitors had been a weak 10%, but rose to 27% after the new features shipped",
+                    ko: "신규 방문자 대비 재방문 비율이 10%로 저조했지만, 신규 기능 추가 및 구축 이후 재방문 비율이 27%로 상승",
+                  },
+                },
+                {
+                  label: { en: "Takeaway", ko: "기대사항" },
+                  text: {
+                    en: "Raising visits from returning users — who already have a lower purchase barrier — drives revenue while cutting the cost of acquiring new signups",
+                    ko: "구매 심리적 장벽이 낮은 재방문자의 방문율을 높임으로 수익을 창출하며 신규 가입 유도에 드는 비용 절감",
+                  },
+                },
+              ],
+            },
+            {
+              chart: {
+                type: "ring",
+                percent: 80,
+                value: { en: "80%", ko: "80%" },
+                label: { en: "Satisfaction 3+", ko: "만족도 3점↑" },
+              },
+              headline: {
+                en: "Lowered the barrier to creating and reached 80% satisfaction with the experience",
+                ko: "창작의 장벽을 낮추고 사용 경험 만족도 80% 달성",
+              },
+              blocks: [
+                {
+                  label: { en: "Key feedback", ko: "주요 피드백" },
+                  text: {
+                    en: "\"It covers everything I need for digital diary decorating on my tablet — it's so convenient I use it more often now.\"",
+                    ko: "\"태블릿에서 디지털 다꾸에 필요한 기능을 다 해결할 수 있어서 너무 편하고 더 자주 쓰게 돼요.\"",
+                  },
+                },
+              ],
+            },
+          ],
+          limitationNote: {
+            en: "* Limitation: these result metrics are also influenced by UX changes, new features, notifications, and marketing variables",
+            ko: "* 한계: 결과 지표는 UX 개선, 신규 기능, 알림, 마케팅 변수의 영향을 받음",
+          },
+        },
   {
     id: "project-02",
     number: "02",
