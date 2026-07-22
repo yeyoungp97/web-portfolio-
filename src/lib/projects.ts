@@ -402,6 +402,102 @@ export const PROJECTS: Project[] = [
             },
           ],
         },
+        {
+          type: "featureShowcase",
+          eyebrow: { en: "6. Deliverables", ko: "6. 결과물" },
+          heading: {
+            en: "Three new features that support product use and management",
+            ko: "상품 사용과 관리를 보조하는 신규 기능 3가지",
+          },
+          features: [
+            {
+              tag: {
+                en: "01 · Environment optimization + unified management",
+                ko: "01 · 환경 최적화 + 통합 관리",
+              },
+              title: { en: "Split-screen drag & drop", ko: "분할화면 Drag&Drop" },
+              body: {
+                en: "A split-screen feature that lets users drag stickers straight into use, supporting writing without the hassle of switching apps. The old split view required edit→crop→copy→paste across separate screens; the new feature does all of this in one screen.",
+                ko: "스티커를 바로 끌어다 쓸 수 있는 분할 화면 기능으로, 앱을 오가는 번거로움 없이 필기를 보조합니다. 기존 Split view는 편집→자르기→복사→붙이기를 각 화면에서 진행했지만, 신규 기능은 이 모든 단계를 한 화면에서 진행합니다.",
+              },
+              bullets: [
+                {
+                  en: "Environment optimization — used side-by-side with the writing app via drag-and-drop, no screen switching needed",
+                  ko: "환경 최적화 — 필기앱과 나란히 두고 Drag&Drop으로 사용, 화면 전환 불필요",
+                },
+                {
+                  en: "Unified management — products bought outside the platform are managed inside the app too (import from Files, Photos, or purchase history)",
+                  ko: "통합 관리 — 플랫폼 외 구매 상품도 앱 내 함께 관리 (내 파일·사진·구매내역에서 가져오기)",
+                },
+                {
+                  en: "Unified management — per-item editing (cropping) shortens the time from purchase to use",
+                  ko: "통합 관리 — 상품 개별 편집(자르기) 기능으로 구매 이후 사용까지의 시간 단축",
+                },
+              ],
+              imageCaption: {
+                en: "Split-screen drag & drop screenshot",
+                ko: "분할화면 Drag&Drop 스크린샷",
+              },
+              reverse: false,
+            },
+            {
+              tag: { en: "02 · Personalized recommendations", ko: "02 · 맞춤 추천" },
+              title: {
+                en: "Personalized product recommendations while using the library screen",
+                ko: "보관함 화면에서 상품 사용 중에 맞춤 상품 추천",
+              },
+              body: {
+                en: "No need to leave your writing to go find products — we analyze library and usage data to recommend what's needed. Third-party products can be saved in the library too, letting us finely analyze taste and recommend our own products to grow revenue.",
+                ko: "필기를 하다가 상품을 찾으러 멀리 나갈 필요 없이, 보관함 내 상품 데이터와 사용 데이터를 분석해 필요한 아이템을 추천해 줍니다. 보관함에 타사 상품도 저장할 수 있도록 하여, 사용자의 취향을 세밀히 분석한 후 자사 상품을 추천해주어 매출을 확대합니다.",
+              },
+              bullets: [
+                {
+                  en: "Taste match — recommends a specific creator's work based on frequently-used items in the library",
+                  ko: "취향 맞춤 — 보관함 내 자주 사용하는 상품 데이터 기반으로 특정 작가의 작품 추천",
+                },
+                {
+                  en: "In-library recommendations — recommends similarly-styled products from the purchased list",
+                  ko: "보관함 내 추천 — 구매한 상품 목록 내에서 비슷한 스타일 상품 추천",
+                },
+              ],
+              imageCaption: {
+                en: "Library personalized recommendation screenshot",
+                ko: "보관함 맞춤 추천 스크린샷",
+              },
+              reverse: true,
+            },
+            {
+              tag: { en: "03 · Discovery support", ko: "03 · 탐색 보조" },
+              title: {
+                en: "Home-screen support for quickly finding products that match your taste",
+                ko: "홈 화면에서 빠른 취향 찾기를 위한 취향 상품 탐색 보조",
+              },
+              body: {
+                en: "Combines past purchase history and interest keywords to build a personal collection, and references shopping-bag groups from users with similar taste to cut down discovery time.",
+                ko: "과거 구매 이력과 관심 키워드를 조합해 나를 위한 컬렉션을 완성하고, 유사한 취향을 가진 사용자들의 쇼핑백 그룹을 참고해 탐색 시간을 줄여줍니다.",
+              },
+              bullets: [
+                {
+                  en: "My collection — recommends products that pair well based on past purchase data (purchase-based recommendation)",
+                  ko: "나만의 컬렉션 — 과거 구매 데이터 기반 함께 사용할 수 있는 상품 추천 (구매 기반 추천)",
+                },
+                {
+                  en: "My collection — uses other users' data as recommendations for me (similar-bundle recommendation)",
+                  ko: "나만의 컬렉션 — 타인의 데이터를 나를 위한 추천으로 활용 (유사 묶음 추천)",
+                },
+                {
+                  en: "Discovery support — select keywords matching your interests for one-page discovery (fast taste discovery)",
+                  ko: "탐색 보조 — 관심사에 부합하는 키워드를 선택해 원페이지 탐색 (빠른 취향 탐색)",
+                },
+              ],
+              imageCaption: {
+                en: "Home screen personalized recommendation screenshot",
+                ko: "홈 화면 맞춤 추천 스크린샷",
+              },
+              reverse: false,
+            },
+          ],
+        },
   {
     id: "project-02",
     number: "02",
